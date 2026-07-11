@@ -1,0 +1,3486 @@
+{
+    "type": "FeatureCollection",
+    "name": "ALL_Ships",
+    "features": [
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    119.60515,
+                    34.816704
+                ]
+            },
+            "properties": {
+                "mmsi": "413875023",
+                "imo": "",
+                "shipname": "CHINACOASTGUARD1103",
+                "country": "CHINA",
+                "last_pos": "2026.07.11 18:46:54",
+                "vsl_length": 70,
+                "type_name": "Law Enforce",
+                "draught": 6.5,
+                "course": "56",
+                "speed": "0.60",
+                "ship_lat": 34.816704,
+                "ship_lon": 119.60515,
+                "last_port_name": "SHANGHAI",
+                "departure_port_info_portTime": "2026.07.05 09:05:00",
+                "next_port_name": "SHANGHAI",
+                "arrival_port_info_label": "LIANYUNGANG ANCH [CN]",
+                "arrival_time_datetime": "2026.07.09 05:09:00"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    108.63971,
+                    21.737825
+                ]
+            },
+            "properties": {
+                "mmsi": "413875661",
+                "imo": "",
+                "shipname": "CCG01",
+                "country": "CHINA",
+                "last_pos": "2026.07.12 02:51:55",
+                "vsl_length": 47,
+                "type_name": "Law Enforce",
+                "draught": 0.0,
+                "course": 0,
+                "speed": "0.00",
+                "ship_lat": 21.737825,
+                "ship_lon": 108.63971,
+                "last_port_name": "QINZHOU",
+                "departure_port_info_portTime": "2026.06.04 10:23:00",
+                "next_port_name": "",
+                "arrival_port_info_label": "<span class=\"text-default\">CN</span><span class=\"text-default text-darker\">QZH</span>",
+                "arrival_time_datetime": "2026.06.04 15:46:00"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    119.58921,
+                    34.816906
+                ]
+            },
+            "properties": {
+                "mmsi": "413875025",
+                "imo": "",
+                "shipname": "CHINACOASTGUARD1105",
+                "country": "CHINA",
+                "last_pos": "2026.07.12 02:53:55",
+                "vsl_length": 93,
+                "type_name": "Law Enforce",
+                "draught": 0.0,
+                "course": 0,
+                "speed": "0.20",
+                "ship_lat": 34.816906,
+                "ship_lon": 119.58921,
+                "last_port_name": "LIANYUNGANG",
+                "departure_port_info_portTime": "2026.07.11 01:00:00",
+                "next_port_name": "LIANYUNGANG",
+                "arrival_port_info_label": "LIANYUNGANG ANCH [CN]",
+                "arrival_time_datetime": "2026.07.11 01:00:00"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    119.6026,
+                    34.801418
+                ]
+            },
+            "properties": {
+                "mmsi": "413875031",
+                "imo": "",
+                "shipname": "CHINACOASTGUARD1109",
+                "country": "CHINA",
+                "last_pos": "2026.07.11 10:22:58",
+                "vsl_length": 100,
+                "type_name": "Law Enforce",
+                "draught": 0.0,
+                "course": 0,
+                "speed": "0.00",
+                "ship_lat": 34.801418,
+                "ship_lon": 119.6026,
+                "last_port_name": "LIANYUNGANG",
+                "departure_port_info_portTime": "2026.07.10 00:54:00",
+                "next_port_name": "",
+                "arrival_port_info_label": "LIANYUNGANG ANCH [CN]",
+                "arrival_time_datetime": "2026.07.10 01:11:00"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    123.96941,
+                    37.317665
+                ]
+            },
+            "properties": {
+                "mmsi": "413875765",
+                "imo": "9607497",
+                "shipname": "ZHONG GUO HAI JIAN 26",
+                "country": "CHINA",
+                "last_pos": "2026.07.12 02:57:58",
+                "vsl_length": 78,
+                "type_name": "Research/Survey Vessel",
+                "draught": 4.2,
+                "course": 0,
+                "speed": "3.50",
+                "ship_lat": 37.317665,
+                "ship_lon": 123.96941,
+                "last_port_name": "DALIAN",
+                "departure_port_info_portTime": "2026.06.27 14:11:00",
+                "next_port_name": "DALIAN ANCH",
+                "arrival_port_info_label": "DALIAN ANCH [CN]",
+                "arrival_time_datetime": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    119.85825,
+                    34.952892
+                ]
+            },
+            "properties": {
+                "mmsi": "413875014",
+                "imo": "",
+                "shipname": "CHINACOASTGUARD1303",
+                "country": "CHINA",
+                "last_pos": "2026.07.12 02:46:58",
+                "vsl_length": 112,
+                "type_name": "Other",
+                "draught": 0.0,
+                "course": 0,
+                "speed": "0.20",
+                "ship_lat": 34.952892,
+                "ship_lon": 119.85825,
+                "last_port_name": "SHANGHAI",
+                "departure_port_info_portTime": "2026.07.09 10:42:00",
+                "next_port_name": "SHANGHAI",
+                "arrival_port_info_label": "LIANYUNGANG ANCH [CN]",
+                "arrival_time_datetime": "2026.07.10 08:05:00"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    117.68219,
+                    23.358217
+                ]
+            },
+            "properties": {
+                "mmsi": "413875010",
+                "imo": "",
+                "shipname": "1401",
+                "country": "CHINA",
+                "last_pos": "2026.07.11 11:41:01",
+                "vsl_length": 99,
+                "type_name": "Law Enforce",
+                "draught": 6.0,
+                "course": "129",
+                "speed": "13.80",
+                "ship_lat": 23.358217,
+                "ship_lon": 117.68219,
+                "last_port_name": "SHANGHAI",
+                "departure_port_info_portTime": "2026.07.02 09:55:00",
+                "next_port_name": "SHANGHAI",
+                "arrival_port_info_label": "<span class=\"text-default\">CN</span><span class=\"text-default text-darker\">SHG</span>",
+                "arrival_time_datetime": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    119.85262,
+                    34.968342
+                ]
+            },
+            "properties": {
+                "mmsi": "413875018",
+                "imo": "",
+                "shipname": "CHINACOASTGUARD1307",
+                "country": "CHINA",
+                "last_pos": "2026.07.12 02:56:01",
+                "vsl_length": 134,
+                "type_name": "Law Enforce",
+                "draught": 5.0,
+                "course": "356",
+                "speed": "0.50",
+                "ship_lat": 34.968342,
+                "ship_lon": 119.85262,
+                "last_port_name": "SHANGHAI",
+                "departure_port_info_portTime": "2026.07.10 15:10:00",
+                "next_port_name": "SHANGHAI",
+                "arrival_port_info_label": "<span class=\"text-default\">CN</span><span class=\"text-default text-darker\">SHG</span>",
+                "arrival_time_datetime": "2026.09.06 19:51:00"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.50558,
+                    22.162012
+                ]
+            },
+            "properties": {
+                "mmsi": "413875631",
+                "imo": "",
+                "shipname": "CHINACOASTGUARD21567",
+                "country": "CHINA",
+                "last_pos": "2026.07.12 02:57:01",
+                "vsl_length": 13,
+                "type_name": "Law Enforce",
+                "draught": 3.8,
+                "course": 0,
+                "speed": "0.00",
+                "ship_lat": 22.162012,
+                "ship_lon": 113.50558,
+                "last_port_name": "CHIWAN",
+                "departure_port_info_portTime": "2026.07.10 15:10:00",
+                "next_port_name": "HONGWAN",
+                "arrival_port_info_label": "<span class=\"text-default\">CN</span><span class=\"text-default text-darker\">HGW</span>",
+                "arrival_time_datetime": "2026.07.10 16:42:00"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    121.54412,
+                    31.25635
+                ]
+            },
+            "properties": {
+                "mmsi": "413875011",
+                "imo": "",
+                "shipname": "CHINACOASTGUARD1402",
+                "country": "CHINA",
+                "last_pos": "2026.07.12 02:56:01",
+                "vsl_length": 102,
+                "type_name": "Other",
+                "draught": 2.8,
+                "course": 0,
+                "speed": "0.00",
+                "ship_lat": 31.25635,
+                "ship_lon": 121.54412,
+                "last_port_name": "SHANGHAI",
+                "departure_port_info_portTime": "2026.07.09 10:56:00",
+                "next_port_name": "",
+                "arrival_port_info_label": "<span class=\"text-default\">CN</span><span class=\"text-default text-darker\">SHG</span>",
+                "arrival_time_datetime": "2026.07.09 11:26:00"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    117.06224,
+                    23.50576
+                ]
+            },
+            "properties": {
+                "mmsi": "413875052",
+                "imo": "9351878",
+                "shipname": "ZHONG GUO HAI JING 2102",
+                "country": "CHINA",
+                "last_pos": "2026.07.12 00:23:03",
+                "vsl_length": 74,
+                "type_name": "Patrol Vessel",
+                "draught": 0.2,
+                "course": 0,
+                "speed": "0.40",
+                "ship_lat": 23.50576,
+                "ship_lon": 117.06224,
+                "last_port_name": "XIAMEN",
+                "departure_port_info_portTime": "2026.06.24 10:46:00",
+                "next_port_name": "",
+                "arrival_port_info_label": "",
+                "arrival_time_datetime": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    120.19432,
+                    31.935499
+                ]
+            },
+            "properties": {
+                "mmsi": "413875045",
+                "imo": "",
+                "shipname": "CHINACOASTGUARD2201",
+                "country": "CHINA",
+                "last_pos": "2026.07.12 02:53:03",
+                "vsl_length": 112,
+                "type_name": "Law Enforce",
+                "draught": 3.7,
+                "course": 0,
+                "speed": "0.00",
+                "ship_lat": 31.935499,
+                "ship_lon": 120.19432,
+                "last_port_name": "SHANGHAI",
+                "departure_port_info_portTime": "2026.07.09 09:05:00",
+                "next_port_name": "",
+                "arrival_port_info_label": "JIANGYIN ANCH [CN]",
+                "arrival_time_datetime": "2026.07.09 15:32:00"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    118.01617,
+                    24.424509
+                ]
+            },
+            "properties": {
+                "mmsi": "413875051",
+                "imo": "",
+                "shipname": "CHINA COASTGUARD2101",
+                "country": "CHINA",
+                "last_pos": "2026.07.11 07:30:03",
+                "vsl_length": 70,
+                "type_name": "Law Enforce",
+                "draught": 4.0,
+                "course": 0,
+                "speed": "0.00",
+                "ship_lat": 24.424509,
+                "ship_lon": 118.01617,
+                "last_port_name": "XIAMEN",
+                "departure_port_info_portTime": "2026.05.10 07:32:00",
+                "next_port_name": "",
+                "arrival_port_info_label": "XIAMEN ANCH [CN]",
+                "arrival_time_datetime": "2026.07.09 14:37:00"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    114.5808,
+                    22.564707
+                ]
+            },
+            "properties": {
+                "mmsi": "413875046",
+                "imo": "",
+                "shipname": "CHINACOASTGUARD2202",
+                "country": "CHINA",
+                "last_pos": "2026.07.12 02:13:03",
+                "vsl_length": 110,
+                "type_name": "Law Enforce",
+                "draught": 0.0,
+                "course": 0,
+                "speed": "0.10",
+                "ship_lat": 22.564707,
+                "ship_lon": 114.5808,
+                "last_port_name": "ZHOUSHAN",
+                "departure_port_info_portTime": "2026.07.08 07:06:00",
+                "next_port_name": "",
+                "arrival_port_info_label": "<span class=\"text-default\">CN</span><span class=\"text-default text-darker\">HUI</span>",
+                "arrival_time_datetime": "2026.07.10 08:48:00"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    117.10719,
+                    23.50112
+                ]
+            },
+            "properties": {
+                "mmsi": "413875047",
+                "imo": "",
+                "shipname": "CHINACOASTGUARD2203",
+                "country": "CHINA",
+                "last_pos": "2026.07.11 10:52:04",
+                "vsl_length": 2,
+                "type_name": "Law Enforce",
+                "draught": 3.2,
+                "course": 0,
+                "speed": "0.10",
+                "ship_lat": 23.50112,
+                "ship_lon": 117.10719,
+                "last_port_name": "ZHOUSHAN",
+                "departure_port_info_portTime": "2026.07.05 08:19:00",
+                "next_port_name": "",
+                "arrival_port_info_label": "H",
+                "arrival_time_datetime": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    114.60078,
+                    22.565077
+                ]
+            },
+            "properties": {
+                "mmsi": "413875048",
+                "imo": "",
+                "shipname": "CHINACOASTGUARD2204",
+                "country": "CHINA",
+                "last_pos": "2026.07.12 02:46:05",
+                "vsl_length": 102,
+                "type_name": "Law Enforce",
+                "draught": 4.0,
+                "course": 0,
+                "speed": "0.00",
+                "ship_lat": 22.565077,
+                "ship_lon": 114.60078,
+                "last_port_name": "ZHOUSHAN",
+                "departure_port_info_portTime": "2026.07.08 06:40:00",
+                "next_port_name": "",
+                "arrival_port_info_label": "HUIZHOU ANCH [CN]",
+                "arrival_time_datetime": "2026.07.10 08:56:00"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    114.58837,
+                    22.567394
+                ]
+            },
+            "properties": {
+                "mmsi": "413875033",
+                "imo": "",
+                "shipname": "CHINACOASTGUARD 2301",
+                "country": "CHINA",
+                "last_pos": "2026.07.12 02:56:05",
+                "vsl_length": 98,
+                "type_name": "Law Enforce",
+                "draught": 0.0,
+                "course": 0,
+                "speed": "0.10",
+                "ship_lat": 22.567394,
+                "ship_lon": 114.58837,
+                "last_port_name": "ZHOUSHAN",
+                "departure_port_info_portTime": "2026.07.08 06:43:00",
+                "next_port_name": "YUHUAN",
+                "arrival_port_info_label": "HUIZHOU ANCH [CN]",
+                "arrival_time_datetime": "2026.07.10 08:46:00"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    114.60733,
+                    22.560612
+                ]
+            },
+            "properties": {
+                "mmsi": "413875034",
+                "imo": "",
+                "shipname": "CHINACOASTGUARD2302",
+                "country": "CHINA",
+                "last_pos": "2026.07.12 02:53:05",
+                "vsl_length": 98,
+                "type_name": "Law Enforce",
+                "draught": 4.8,
+                "course": 0,
+                "speed": "0.00",
+                "ship_lat": 22.560612,
+                "ship_lon": 114.60733,
+                "last_port_name": "ZHOUSHAN",
+                "departure_port_info_portTime": "2026.07.08 06:59:00",
+                "next_port_name": "ZHOUSHAN ANCH",
+                "arrival_port_info_label": "HUIZHOU ANCH [CN]",
+                "arrival_time_datetime": "2026.07.10 09:23:00"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    119.876,
+                    34.979301
+                ]
+            },
+            "properties": {
+                "mmsi": "413875036",
+                "imo": "",
+                "shipname": "CHINACOASTGUARD2304",
+                "country": "CHINA",
+                "last_pos": "2026.07.12 02:25:06",
+                "vsl_length": 123,
+                "type_name": "Law Enforce",
+                "draught": 4.6,
+                "course": "188",
+                "speed": "0.50",
+                "ship_lat": 34.979301,
+                "ship_lon": 119.876,
+                "last_port_name": "LIANYUNGANG",
+                "departure_port_info_portTime": "2026.07.10 17:25:00",
+                "next_port_name": "",
+                "arrival_port_info_label": "LIANYUNGANG ANCH [CN]",
+                "arrival_time_datetime": "2026.07.10 17:25:00"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    118.295,
+                    23.843334
+                ]
+            },
+            "properties": {
+                "mmsi": "413875035",
+                "imo": "",
+                "shipname": "CHINACOASTGUARD 2303",
+                "country": "CHINA",
+                "last_pos": "2026.07.12 02:46:06",
+                "vsl_length": 2,
+                "type_name": "Law Enforce",
+                "draught": 6.4,
+                "course": "47",
+                "speed": "9.00",
+                "ship_lat": 23.843334,
+                "ship_lon": 118.295,
+                "last_port_name": "ZHOUSHAN",
+                "departure_port_info_portTime": "2026.07.08 11:44:00",
+                "next_port_name": "NINGBO",
+                "arrival_port_info_label": "<span class=\"text-default\">CN</span><span class=\"text-default text-darker\">NBG</span>",
+                "arrival_time_datetime": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    117.83334,
+                    23.462542
+                ]
+            },
+            "properties": {
+                "mmsi": "413875037",
+                "imo": "3430000",
+                "shipname": "CHINACOASTGUARD2305",
+                "country": "CHINA",
+                "last_pos": "2026.07.11 11:24:06",
+                "vsl_length": 150,
+                "type_name": "Patrol Vessel",
+                "draught": 7.0,
+                "course": "191",
+                "speed": "12.60",
+                "ship_lat": 23.462542,
+                "ship_lon": 117.83334,
+                "last_port_name": "ZHOUSHAN",
+                "departure_port_info_portTime": "2026.07.02 16:25:00",
+                "next_port_name": "",
+                "arrival_port_info_label": "N",
+                "arrival_time_datetime": "2026.10.30 22:00:00"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    120.7179,
+                    21.215038
+                ]
+            },
+            "properties": {
+                "mmsi": "413875039",
+                "imo": "9763643",
+                "shipname": "ZHONG GUO HAI JING 2501",
+                "country": "CHINA",
+                "last_pos": "2026.07.12 00:58:08",
+                "vsl_length": 129,
+                "type_name": "Patrol Vessel",
+                "draught": 6.1,
+                "course": "81",
+                "speed": "14.10",
+                "ship_lat": 21.215038,
+                "ship_lon": 120.7179,
+                "last_port_name": "ZHOUSHAN",
+                "departure_port_info_portTime": "2026.07.08 15:58:00",
+                "next_port_name": "ZHOUSHAN",
+                "arrival_port_info_label": "<span class=\"text-default\">CN</span><span class=\"text-default text-darker\">ZOS</span>",
+                "arrival_time_datetime": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    120.2794,
+                    25.258228
+                ]
+            },
+            "properties": {
+                "mmsi": "413875044",
+                "imo": "",
+                "shipname": "CHINACOASTGUARD2308",
+                "country": "CHINA",
+                "last_pos": "2026.07.12 02:40:08",
+                "vsl_length": 27,
+                "type_name": "Unspecified",
+                "draught": 4.8,
+                "course": "43",
+                "speed": "5.00",
+                "ship_lat": 25.258228,
+                "ship_lon": 120.2794,
+                "last_port_name": "ZHOUSHAN",
+                "departure_port_info_portTime": "2026.07.08 12:05:00",
+                "next_port_name": "ZHOUSHAN",
+                "arrival_port_info_label": "<span class=\"text-default\">CN</span><span class=\"text-default text-darker\">ZOS</span>",
+                "arrival_time_datetime": "2026.11.11 19:51:00"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    117.08607,
+                    23.501181
+                ]
+            },
+            "properties": {
+                "mmsi": "413875055",
+                "imo": "",
+                "shipname": "CHINACOASTGUARD2505",
+                "country": "CHINA",
+                "last_pos": "2026.07.12 02:57:09",
+                "vsl_length": 107,
+                "type_name": "Reserved",
+                "draught": 5.6,
+                "course": 0,
+                "speed": "0.20",
+                "ship_lat": 23.501181,
+                "ship_lon": 117.08607,
+                "last_port_name": "YUHUAN",
+                "departure_port_info_portTime": "2026.07.07 13:08:00",
+                "next_port_name": "",
+                "arrival_port_info_label": "S",
+                "arrival_time_datetime": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.80329,
+                    22.14109
+                ]
+            },
+            "properties": {
+                "mmsi": "413875348",
+                "imo": "",
+                "shipname": "CHINACOASTGUARD3101",
+                "country": "CHINA",
+                "last_pos": "2026.07.12 02:58:09",
+                "vsl_length": 150,
+                "type_name": "Law Enforce",
+                "draught": 3.6,
+                "course": "357",
+                "speed": "0.50",
+                "ship_lat": 22.14109,
+                "ship_lon": 113.80329,
+                "last_port_name": "GUANGZHOU",
+                "departure_port_info_portTime": "2026.07.09 10:29:00",
+                "next_port_name": "GUANGZHOU",
+                "arrival_port_info_label": "GUISHAN ANCH [CN]",
+                "arrival_time_datetime": "2026.07.10 17:23:00"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    119.35421,
+                    24.778275
+                ]
+            },
+            "properties": {
+                "mmsi": "413875042",
+                "imo": "",
+                "shipname": "CHINACOASTGUARD2503",
+                "country": "CHINA",
+                "last_pos": "2026.07.11 22:57:09",
+                "vsl_length": 27,
+                "type_name": "Tanker",
+                "draught": 5.0,
+                "course": "184",
+                "speed": "9.30",
+                "ship_lat": 24.778275,
+                "ship_lon": 119.35421,
+                "last_port_name": "ZHOUSHAN",
+                "departure_port_info_portTime": "2026.07.08 12:30:00",
+                "next_port_name": "ZHOUSHAN",
+                "arrival_port_info_label": "<span class=\"text-default\">CN</span><span class=\"text-default text-darker\">ZOS</span>",
+                "arrival_time_datetime": "2026.09.06 19:51:00"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.43507,
+                    23.077921
+                ]
+            },
+            "properties": {
+                "mmsi": "413875342",
+                "imo": "",
+                "shipname": "CHINACOASTGUARD3301",
+                "country": "CHINA",
+                "last_pos": "2026.07.12 02:51:11",
+                "vsl_length": 98,
+                "type_name": "Law Enforce",
+                "draught": 5.5,
+                "course": 0,
+                "speed": "0.00",
+                "ship_lat": 23.077921,
+                "ship_lon": 113.43507,
+                "last_port_name": "GUANGZHOU",
+                "departure_port_info_portTime": "2026.05.29 09:15:00",
+                "next_port_name": "GUANGZHOU",
+                "arrival_port_info_label": "<span class=\"text-default\">CN</span><span class=\"text-default text-darker\">GZG</span>",
+                "arrival_time_datetime": "2026.07.10 10:23:00"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.43148,
+                    23.076712
+                ]
+            },
+            "properties": {
+                "mmsi": "413875347",
+                "imo": "",
+                "shipname": "CHINACOASTGUARD3306",
+                "country": "CHINA",
+                "last_pos": "2026.07.11 17:12:13",
+                "vsl_length": 160,
+                "type_name": "Law Enforce",
+                "draught": 10.0,
+                "course": 0,
+                "speed": "0.00",
+                "ship_lat": 23.076712,
+                "ship_lon": 113.43148,
+                "last_port_name": "GUANGZHOU",
+                "departure_port_info_portTime": "2026.06.27 08:44:00",
+                "next_port_name": "",
+                "arrival_port_info_label": "<span class=\"text-default\">CN</span><span class=\"text-default text-darker\">GZG</span>",
+                "arrival_time_datetime": "2026.07.01 09:53:00"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    109.21267,
+                    19.726276
+                ]
+            },
+            "properties": {
+                "mmsi": "413875365",
+                "imo": "",
+                "shipname": "CHINACOASTGUARD4003",
+                "country": "CHINA",
+                "last_pos": "2026.07.11 09:24:15",
+                "vsl_length": 64,
+                "type_name": "Law Enforce",
+                "draught": 2.8,
+                "course": 0,
+                "speed": "0.00",
+                "ship_lat": 19.726276,
+                "ship_lon": 109.21267,
+                "last_port_name": "YANGPU",
+                "departure_port_info_portTime": "2026.04.13 20:28:00",
+                "next_port_name": "",
+                "arrival_port_info_label": "<span class=\"text-default\">CN</span><span class=\"text-default text-darker\">YPG</span>",
+                "arrival_time_datetime": "2026.07.02 15:14:00"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    110.82619,
+                    19.558485
+                ]
+            },
+            "properties": {
+                "mmsi": "413875377",
+                "imo": "",
+                "shipname": "CHINA COASTGUARD4202",
+                "country": "CHINA",
+                "last_pos": "2026.07.11 11:07:19",
+                "vsl_length": 102,
+                "type_name": "Law Enforce",
+                "draught": 7.0,
+                "course": 0,
+                "speed": "0.10",
+                "ship_lat": 19.558485,
+                "ship_lon": 110.82619,
+                "last_port_name": "SANYA",
+                "departure_port_info_portTime": "2026.07.02 16:52:00",
+                "next_port_name": "ZHANJIANG",
+                "arrival_port_info_label": "<span class=\"text-default\">CN</span><span class=\"text-default text-darker\">ZHA</span>",
+                "arrival_time_datetime": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    112.28644,
+                    16.796
+                ]
+            },
+            "properties": {
+                "mmsi": "413875378",
+                "imo": "",
+                "shipname": "CHINACOASTGUARD4203",
+                "country": "CHINA",
+                "last_pos": "2026.07.11 05:59:19",
+                "vsl_length": 102,
+                "type_name": "Law Enforce",
+                "draught": 3.8,
+                "course": "18",
+                "speed": "3.20",
+                "ship_lat": 16.796,
+                "ship_lon": 112.28644,
+                "last_port_name": "ZHANJIANG",
+                "departure_port_info_portTime": "2025.09.29 09:23:00",
+                "next_port_name": "",
+                "arrival_port_info_label": "Y",
+                "arrival_time_datetime": "2026.10.16 20:15:00"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    110.62957,
+                    15.540388
+                ]
+            },
+            "properties": {
+                "mmsi": "413875374",
+                "imo": "",
+                "shipname": "CHINA COASTGUARD4304",
+                "country": "CHINA",
+                "last_pos": "2026.07.11 15:07:20",
+                "vsl_length": 112,
+                "type_name": "Other",
+                "draught": 0.0,
+                "course": "280",
+                "speed": "1.70",
+                "ship_lat": 15.540388,
+                "ship_lon": 110.62957,
+                "last_port_name": "DONG GUAN",
+                "departure_port_info_portTime": "2026.06.23 08:33:00",
+                "next_port_name": "",
+                "arrival_port_info_label": "",
+                "arrival_time_datetime": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    114.23473,
+                    11.048057
+                ]
+            },
+            "properties": {
+                "mmsi": "413875406",
+                "imo": "",
+                "shipname": "COASTGUARD5102",
+                "country": "CHINA",
+                "last_pos": "2026.07.12 02:57:22",
+                "vsl_length": 0,
+                "type_name": "Law Enforce",
+                "draught": 4.3,
+                "course": "329",
+                "speed": "1.80",
+                "ship_lat": 11.048057,
+                "ship_lon": 114.23473,
+                "last_port_name": "SANYA",
+                "departure_port_info_portTime": "2026.03.11 08:20:00",
+                "next_port_name": "",
+                "arrival_port_info_label": "SANYAGANG",
+                "arrival_time_datetime": "2026.09.07 17:47:00"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    109.76199,
+                    18.334272
+                ]
+            },
+            "properties": {
+                "mmsi": "413875410",
+                "imo": "",
+                "shipname": "CHINACOASTGUARD 5502",
+                "country": "CHINA",
+                "last_pos": "2026.07.12 01:43:26",
+                "vsl_length": 107,
+                "type_name": "Tanker",
+                "draught": 5.3,
+                "course": 0,
+                "speed": "0.00",
+                "ship_lat": 18.334272,
+                "ship_lon": 109.76199,
+                "last_port_name": "SANYA",
+                "departure_port_info_portTime": "2026.07.04 19:22:00",
+                "next_port_name": "",
+                "arrival_port_info_label": "",
+                "arrival_time_datetime": "2026.11.16 00:00:00"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    111.05015,
+                    5.3917732
+                ]
+            },
+            "properties": {
+                "mmsi": "413479690",
+                "imo": "",
+                "shipname": "CHINACOASTGUARD5403",
+                "country": "CHINA",
+                "last_pos": "2026.07.11 19:09:27",
+                "vsl_length": 99,
+                "type_name": "Law Enforce",
+                "draught": 6.0,
+                "course": "326",
+                "speed": "8.80",
+                "ship_lat": 5.3917732,
+                "ship_lon": 111.05015,
+                "last_port_name": "SANYA",
+                "departure_port_info_portTime": "2026.06.25 18:21:00",
+                "next_port_name": "SANYA ANCH",
+                "arrival_port_info_label": "SANYA ANCH [CN]",
+                "arrival_time_datetime": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    120.82708,
+                    38.0065
+                ]
+            },
+            "properties": {
+                "mmsi": "413875762",
+                "imo": "",
+                "shipname": "CHINACOASTGUARD6102",
+                "country": "CHINA",
+                "last_pos": "2026.07.12 02:24:27",
+                "vsl_length": 74,
+                "type_name": "Law Enforce",
+                "draught": 6.7,
+                "course": "279",
+                "speed": "8.50",
+                "ship_lat": 38.0065,
+                "ship_lon": 120.82708,
+                "last_port_name": "YANTAI",
+                "departure_port_info_portTime": "2026.07.03 08:01:00",
+                "next_port_name": "JIMIYA ANCH",
+                "arrival_port_info_label": "JIMIYA ANCH [CN]",
+                "arrival_time_datetime": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    121.69682,
+                    38.943256
+                ]
+            },
+            "properties": {
+                "mmsi": "413875763",
+                "imo": "9365063",
+                "shipname": "ZHONG GUO HAI JING 1115",
+                "country": "CHINA",
+                "last_pos": "2026.07.12 01:20:27",
+                "vsl_length": 88,
+                "type_name": "Research/Survey Vessel",
+                "draught": 2.4,
+                "course": "54",
+                "speed": "0.50",
+                "ship_lat": 38.943256,
+                "ship_lon": 121.69682,
+                "last_port_name": "DALIAN",
+                "departure_port_info_portTime": "2026.07.11 09:00:00",
+                "next_port_name": "",
+                "arrival_port_info_label": "WEIHAI [CN]",
+                "arrival_time_datetime": "2026.07.11 09:00:00"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    121.13485,
+                    37.956692
+                ]
+            },
+            "properties": {
+                "mmsi": "413875766",
+                "imo": "",
+                "shipname": "CHINACOASTGUARD6106",
+                "country": "CHINA",
+                "last_pos": "2026.07.12 00:29:28",
+                "vsl_length": 84,
+                "type_name": "Law Enforce",
+                "draught": 0.0,
+                "course": "288",
+                "speed": "9.10",
+                "ship_lat": 37.956692,
+                "ship_lon": 121.13485,
+                "last_port_name": "YANTAI",
+                "departure_port_info_portTime": "2026.05.03 08:23:00",
+                "next_port_name": "YANTAI",
+                "arrival_port_info_label": "<span class=\"text-default\">CN</span><span class=\"text-default text-darker\">YTG</span>",
+                "arrival_time_datetime": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    123.00733,
+                    36.645779
+                ]
+            },
+            "properties": {
+                "mmsi": "413875767",
+                "imo": "",
+                "shipname": "CHINACOASTGUARD6107",
+                "country": "CHINA",
+                "last_pos": "2026.07.12 01:33:28",
+                "vsl_length": 0,
+                "type_name": "Law Enforce",
+                "draught": 4.2,
+                "course": "311",
+                "speed": "11.10",
+                "ship_lat": 36.645779,
+                "ship_lon": 123.00733,
+                "last_port_name": "QINGDAO",
+                "departure_port_info_portTime": "2026.06.29 09:11:00",
+                "next_port_name": "QINGDAO",
+                "arrival_port_info_label": "<span class=\"text-default\">CN</span><span class=\"text-default text-darker\">QDG</span>",
+                "arrival_time_datetime": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    118.93277,
+                    32.165745
+                ]
+            },
+            "properties": {
+                "mmsi": "413965209",
+                "imo": "",
+                "shipname": "LU JI NING HUO 6108",
+                "country": "CHINA",
+                "last_pos": "2026.07.12 01:08:28",
+                "vsl_length": 53,
+                "type_name": "Cargo",
+                "draught": 0.0,
+                "course": 0,
+                "speed": "0.00",
+                "ship_lat": 32.165745,
+                "ship_lon": 118.93277,
+                "last_port_name": "YANGZHOU",
+                "departure_port_info_portTime": "2026.05.18 13:24:00",
+                "next_port_name": "",
+                "arrival_port_info_label": "<span class=\"text-default\">CN</span><span class=\"text-default text-darker\">NJG</span>",
+                "arrival_time_datetime": "2026.07.08 14:06:00"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    120.7986,
+                    35.996773
+                ]
+            },
+            "properties": {
+                "mmsi": "413875769",
+                "imo": "",
+                "shipname": "CHINACOASTGUARD6109",
+                "country": "CHINA",
+                "last_pos": "2026.07.11 20:12:29",
+                "vsl_length": 90,
+                "type_name": "Law Enforce",
+                "draught": 0.0,
+                "course": "69",
+                "speed": "12.30",
+                "ship_lat": 35.996773,
+                "ship_lon": 120.7986,
+                "last_port_name": "QINGDAO",
+                "departure_port_info_portTime": "2026.07.11 18:04:00",
+                "next_port_name": "",
+                "arrival_port_info_label": "",
+                "arrival_time_datetime": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    123.24676,
+                    36.179314
+                ]
+            },
+            "properties": {
+                "mmsi": "413875752",
+                "imo": "",
+                "shipname": "CHINACOASTGUARD 6302",
+                "country": "CHINA",
+                "last_pos": "2026.07.12 02:57:30",
+                "vsl_length": 98,
+                "type_name": "Law Enforce",
+                "draught": 13.0,
+                "course": "336",
+                "speed": "10.80",
+                "ship_lat": 36.179314,
+                "ship_lon": 123.24676,
+                "last_port_name": "QINGDAO",
+                "departure_port_info_portTime": "2026.05.29 12:40:00",
+                "next_port_name": "QINGDAO",
+                "arrival_port_info_label": "<span class=\"text-default\">CN</span><span class=\"text-default text-darker\">QDG</span>",
+                "arrival_time_datetime": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    122.64642,
+                    36.54026
+                ]
+            },
+            "properties": {
+                "mmsi": "413875756",
+                "imo": "1235456",
+                "shipname": "CHINACOASTGUARD 6306",
+                "country": "CHINA",
+                "last_pos": "2026.07.12 02:16:31",
+                "vsl_length": 110,
+                "type_name": "Law Enforce",
+                "draught": 0.0,
+                "course": "56",
+                "speed": "14.50",
+                "ship_lat": 36.54026,
+                "ship_lon": 122.64642,
+                "last_port_name": "QINGDAO",
+                "departure_port_info_portTime": "2026.07.11 07:11:00",
+                "next_port_name": "JIMIYA ANCH",
+                "arrival_port_info_label": "",
+                "arrival_time_datetime": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    121.33414,
+                    36.013569
+                ]
+            },
+            "properties": {
+                "mmsi": "413875755",
+                "imo": "",
+                "shipname": "CHINACOASTGUARD6305",
+                "country": "CHINA",
+                "last_pos": "2026.07.11 22:26:31",
+                "vsl_length": 0,
+                "type_name": "Law Enforce",
+                "draught": 4.4,
+                "course": "128",
+                "speed": "11.50",
+                "ship_lat": 36.013569,
+                "ship_lon": 121.33414,
+                "last_port_name": "QINGDAO",
+                "departure_port_info_portTime": "2026.07.11 18:03:00",
+                "next_port_name": "QINGDAO",
+                "arrival_port_info_label": "",
+                "arrival_time_datetime": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    120.7617,
+                    35.951481
+                ]
+            },
+            "properties": {
+                "mmsi": "413875757",
+                "imo": "",
+                "shipname": "CHINACOASTGUARD6307",
+                "country": "CHINA",
+                "last_pos": "2026.07.11 19:24:32",
+                "vsl_length": 111,
+                "type_name": "Law Enforce",
+                "draught": 4.5,
+                "course": "87",
+                "speed": "14.50",
+                "ship_lat": 35.951481,
+                "ship_lon": 120.7617,
+                "last_port_name": "QINGDAO",
+                "departure_port_info_portTime": "2026.07.11 07:08:00",
+                "next_port_name": "QINGDAO",
+                "arrival_port_info_label": "<span class=\"text-default\">CN</span><span class=\"text-default text-darker\">QDG</span>",
+                "arrival_time_datetime": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    121.28976,
+                    35.956825
+                ]
+            },
+            "properties": {
+                "mmsi": "413875759",
+                "imo": "",
+                "shipname": "CHINACOASTGUARD6309",
+                "country": "CHINA",
+                "last_pos": "2026.07.11 21:14:32",
+                "vsl_length": 204,
+                "type_name": "Law Enforce",
+                "draught": 5.0,
+                "course": "90",
+                "speed": "14.60",
+                "ship_lat": 35.956825,
+                "ship_lon": 121.28976,
+                "last_port_name": "QINGDAO",
+                "departure_port_info_portTime": "2026.07.11 18:06:00",
+                "next_port_name": "QINGDAO",
+                "arrival_port_info_label": "<span class=\"text-default\">CN</span><span class=\"text-default text-darker\">QDG</span>",
+                "arrival_time_datetime": "2026.07.13 13:44:00"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    121.89587,
+                    36.165012
+                ]
+            },
+            "properties": {
+                "mmsi": "413875750",
+                "imo": "9767003",
+                "shipname": "ZHONG GUO HAI JING 1501",
+                "country": "CHINA",
+                "last_pos": "2026.07.11 23:16:32",
+                "vsl_length": 129,
+                "type_name": "Patrol Vessel",
+                "draught": 6.0,
+                "course": "54",
+                "speed": "14.60",
+                "ship_lat": 36.165012,
+                "ship_lon": 121.89587,
+                "last_port_name": "QINGDAO",
+                "departure_port_info_portTime": "2026.07.08 07:43:00",
+                "next_port_name": "JIMIYA ANCH",
+                "arrival_port_info_label": "JIMIYA ANCH [CN]",
+                "arrival_time_datetime": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    120.24756,
+                    36.094955
+                ]
+            },
+            "properties": {
+                "mmsi": "413875771",
+                "imo": "",
+                "shipname": "CHINACOASTGUARD6502",
+                "country": "CHINA",
+                "last_pos": "2026.07.12 02:54:33",
+                "vsl_length": 107,
+                "type_name": "Tanker",
+                "draught": 0.0,
+                "course": 0,
+                "speed": "0.00",
+                "ship_lat": 36.094955,
+                "ship_lon": 120.24756,
+                "last_port_name": "QINGDAO",
+                "departure_port_info_portTime": "2026.06.30 10:31:00",
+                "next_port_name": "",
+                "arrival_port_info_label": "<span class=\"text-default\">CN</span><span class=\"text-default text-darker\">QDG</span>",
+                "arrival_time_datetime": "2026.07.02 14:27:00"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    129.86897,
+                    35.409573
+                ]
+            },
+            "properties": {
+                "mmsi": "984400555",
+                "imo": "",
+                "shipname": "COAST GUARD 1009 1",
+                "country": "REPUBLIC OF KOREA",
+                "last_pos": "2026.07.11 13:03:33",
+                "vsl_length": 0,
+                "type_name": "Other",
+                "draught": 0.0,
+                "course": "254",
+                "speed": "5.00",
+                "ship_lat": 35.409573,
+                "ship_lon": 129.86897,
+                "last_port_name": "ULSAN",
+                "departure_port_info_portTime": "2025.12.22 12:35:00",
+                "next_port_name": "",
+                "arrival_port_info_label": "<span class=\"text-default\">KR</span><span class=\"text-default text-darker\">USN</span>",
+                "arrival_time_datetime": "2026.04.16 14:39:00"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    131.05426,
+                    36.114609
+                ]
+            },
+            "properties": {
+                "mmsi": "984404001",
+                "imo": "",
+                "shipname": "COAST GUARD 1003 2",
+                "country": "REPUBLIC OF KOREA",
+                "last_pos": "2026.07.11 14:44:33",
+                "vsl_length": 0,
+                "type_name": "Other",
+                "draught": 0.0,
+                "course": "105",
+                "speed": "0.60",
+                "ship_lat": 36.114609,
+                "ship_lon": 131.05426,
+                "last_port_name": "POHANG",
+                "departure_port_info_portTime": "2026.05.08 09:19:00",
+                "next_port_name": "POHANG",
+                "arrival_port_info_label": "<span class=\"text-default\">KR</span><span class=\"text-default text-darker\">KPO</span>",
+                "arrival_time_datetime": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    119.39535,
+                    34.745659
+                ]
+            },
+            "properties": {
+                "mmsi": "413875062",
+                "imo": "",
+                "shipname": "CHINACOASTGUARD11502",
+                "country": "CHINA",
+                "last_pos": "2026.07.11 19:06:35",
+                "vsl_length": 46,
+                "type_name": "Unspecified",
+                "draught": 2.6,
+                "course": 0,
+                "speed": "0.00",
+                "ship_lat": 34.745659,
+                "ship_lon": 119.39535,
+                "last_port_name": "SHEYANG",
+                "departure_port_info_portTime": "2026.07.08 11:07:00",
+                "next_port_name": "",
+                "arrival_port_info_label": "<span class=\"text-default\">CN</span><span class=\"text-default text-darker\">LYG</span>",
+                "arrival_time_datetime": "2026.07.08 18:47:00"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    121.2823,
+                    31.511814
+                ]
+            },
+            "properties": {
+                "mmsi": "413875063",
+                "imo": "",
+                "shipname": "CHINACOASTGUARD11503",
+                "country": "CHINA",
+                "last_pos": "2026.07.12 02:57:36",
+                "vsl_length": 30,
+                "type_name": "Wing In Grnd",
+                "draught": 3.0,
+                "course": 0,
+                "speed": "0.00",
+                "ship_lat": 31.511814,
+                "ship_lon": 121.2823,
+                "last_port_name": "HAIMEN",
+                "departure_port_info_portTime": "2026.07.09 00:17:00",
+                "next_port_name": "QIDONG",
+                "arrival_port_info_label": "<span class=\"text-default\">CN</span><span class=\"text-default text-darker\">SHG</span>",
+                "arrival_time_datetime": "2026.07.09 06:48:00"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    121.28192,
+                    31.511589
+                ]
+            },
+            "properties": {
+                "mmsi": "413875068",
+                "imo": "",
+                "shipname": "CHINACOASTGUARD11508",
+                "country": "CHINA",
+                "last_pos": "2026.07.12 02:51:38",
+                "vsl_length": 45,
+                "type_name": "Law Enforce",
+                "draught": 2.0,
+                "course": 0,
+                "speed": "0.00",
+                "ship_lat": 31.511589,
+                "ship_lon": 121.28192,
+                "last_port_name": "QIDONG",
+                "departure_port_info_portTime": "2026.07.03 21:50:00",
+                "next_port_name": "TAICANG",
+                "arrival_port_info_label": "<span class=\"text-default\">CN</span><span class=\"text-default text-darker\">SHG</span>",
+                "arrival_time_datetime": "2026.07.05 12:35:00"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    119.39596,
+                    34.747189
+                ]
+            },
+            "properties": {
+                "mmsi": "413875070",
+                "imo": "",
+                "shipname": "CHINACOASTGUARD11510",
+                "country": "CHINA",
+                "last_pos": "2026.07.11 22:21:39",
+                "vsl_length": 60,
+                "type_name": "Law Enforce",
+                "draught": 0.0,
+                "course": 0,
+                "speed": "0.00",
+                "ship_lat": 34.747189,
+                "ship_lon": 119.39596,
+                "last_port_name": "LIANYUNGANG",
+                "departure_port_info_portTime": "2026.07.10 00:45:00",
+                "next_port_name": "LIANYUNGANG",
+                "arrival_port_info_label": "<span class=\"text-default\">CN</span><span class=\"text-default text-darker\">LYG</span>",
+                "arrival_time_datetime": "2026.07.10 02:53:00"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    119.39588,
+                    34.747242
+                ]
+            },
+            "properties": {
+                "mmsi": "413875060",
+                "imo": "",
+                "shipname": "CHINACOASTGVARD11601",
+                "country": "CHINA",
+                "last_pos": "2026.07.11 23:15:39",
+                "vsl_length": 110,
+                "type_name": "High Speed Craft",
+                "draught": 2.8,
+                "course": 0,
+                "speed": "0.00",
+                "ship_lat": 34.747242,
+                "ship_lon": 119.39588,
+                "last_port_name": "LIANYUNGANG",
+                "departure_port_info_portTime": "2026.07.09 21:50:00",
+                "next_port_name": "DONGZAO",
+                "arrival_port_info_label": "<span class=\"text-default\">CN</span><span class=\"text-default text-darker\">LYG</span>",
+                "arrival_time_datetime": "2026.07.09 22:05:00"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    120.17326,
+                    31.943363
+                ]
+            },
+            "properties": {
+                "mmsi": "413875108",
+                "imo": "",
+                "shipname": "CHINACOASTGUARD12508",
+                "country": "CHINA",
+                "last_pos": "2026.07.12 00:21:41",
+                "vsl_length": 39,
+                "type_name": "Law Enforce",
+                "draught": 2.5,
+                "course": 0,
+                "speed": "0.10",
+                "ship_lat": 31.943363,
+                "ship_lon": 120.17326,
+                "last_port_name": "NANTONG",
+                "departure_port_info_portTime": "2026.07.10 05:54:00",
+                "next_port_name": "SHANGHAI",
+                "arrival_port_info_label": "JIANGYIN ANCH [CN]",
+                "arrival_time_datetime": "2026.07.10 14:57:00"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    120.17213,
+                    31.938219
+                ]
+            },
+            "properties": {
+                "mmsi": "413875104",
+                "imo": "",
+                "shipname": "CHINACOASTGUARD12504",
+                "country": "CHINA",
+                "last_pos": "2026.07.12 02:52:41",
+                "vsl_length": 43,
+                "type_name": "Law Enforce",
+                "draught": 1.8,
+                "course": "84",
+                "speed": "0.80",
+                "ship_lat": 31.938219,
+                "ship_lon": 120.17213,
+                "last_port_name": "JINGJIANG",
+                "departure_port_info_portTime": "2026.07.10 15:57:00",
+                "next_port_name": "SHANGHAI",
+                "arrival_port_info_label": "JIANGYIN ANCH [CN]",
+                "arrival_time_datetime": "2026.07.10 15:57:00"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    120.19022,
+                    31.938486
+                ]
+            },
+            "properties": {
+                "mmsi": "413875111",
+                "imo": "",
+                "shipname": "CHINACOASTGUARD12511",
+                "country": "CHINA",
+                "last_pos": "2026.07.12 02:59:42",
+                "vsl_length": 46,
+                "type_name": "Cargo",
+                "draught": 0.2,
+                "course": "247",
+                "speed": "0.50",
+                "ship_lat": 31.938486,
+                "ship_lon": 120.19022,
+                "last_port_name": "JINGJIANG",
+                "departure_port_info_portTime": "2026.07.09 18:22:00",
+                "next_port_name": "SHANGHAI",
+                "arrival_port_info_label": "JIANGYIN ANCH [CN]",
+                "arrival_time_datetime": "2026.07.09 18:38:00"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    120.21909,
+                    31.937887
+                ]
+            },
+            "properties": {
+                "mmsi": "413875109",
+                "imo": "",
+                "shipname": "CHINACOASTGUARD12509",
+                "country": "CHINA",
+                "last_pos": "2026.07.12 02:56:42",
+                "vsl_length": 50,
+                "type_name": "Law Enforce",
+                "draught": 4.2,
+                "course": 0,
+                "speed": "0.40",
+                "ship_lat": 31.937887,
+                "ship_lon": 120.21909,
+                "last_port_name": "SHANGHAI",
+                "departure_port_info_portTime": "2026.07.09 09:16:00",
+                "next_port_name": "SHANGHAI",
+                "arrival_port_info_label": "JIANGYIN ANCH [CN]",
+                "arrival_time_datetime": "2026.07.11 22:56:00"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    120.19762,
+                    31.940353
+                ]
+            },
+            "properties": {
+                "mmsi": "413875113",
+                "imo": "",
+                "shipname": "CHINACOASTGUARD12602",
+                "country": "CHINA",
+                "last_pos": "2026.07.12 02:57:43",
+                "vsl_length": 64,
+                "type_name": "Law Enforce",
+                "draught": 2.8,
+                "course": 0,
+                "speed": "0.20",
+                "ship_lat": 31.940353,
+                "ship_lon": 120.19762,
+                "last_port_name": "SHANGHAI",
+                "departure_port_info_portTime": "2026.07.09 11:36:00",
+                "next_port_name": "SHANGHAI",
+                "arrival_port_info_label": "JIANGYIN ANCH [CN]",
+                "arrival_time_datetime": "2026.07.09 18:16:00"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    119.41623,
+                    34.744396
+                ]
+            },
+            "properties": {
+                "mmsi": "413875129",
+                "imo": "",
+                "shipname": "CHINACOASTGUARD13525",
+                "country": "CHINA",
+                "last_pos": "2026.07.11 19:16:05",
+                "vsl_length": 2,
+                "type_name": "Law Enforce",
+                "draught": 2.3,
+                "course": 0,
+                "speed": "0.00",
+                "ship_lat": 34.744396,
+                "ship_lon": 119.41623,
+                "last_port_name": "LIANYUNGANG",
+                "departure_port_info_portTime": "2026.07.10 20:05:00",
+                "next_port_name": "",
+                "arrival_port_info_label": "<span class=\"text-default\">CN</span><span class=\"text-default text-darker\">LYG</span>",
+                "arrival_time_datetime": "2026.07.10 20:49:00"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    119.41615,
+                    34.744373
+                ]
+            },
+            "properties": {
+                "mmsi": "413875209",
+                "imo": "",
+                "shipname": "CHINACOASTGUARD13526",
+                "country": "CHINA",
+                "last_pos": "2026.07.12 02:59:06",
+                "vsl_length": 60,
+                "type_name": "Unspecified",
+                "draught": 6.7,
+                "course": "21",
+                "speed": "1.70",
+                "ship_lat": 34.744373,
+                "ship_lon": 119.41615,
+                "last_port_name": "LIANYUNGANG",
+                "departure_port_info_portTime": "2026.07.10 17:26:00",
+                "next_port_name": "TAIZHOU",
+                "arrival_port_info_label": "<span class=\"text-default\">CN</span><span class=\"text-default text-darker\">LYG</span>",
+                "arrival_time_datetime": "2026.07.10 20:52:00"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    119.41628,
+                    34.744747
+                ]
+            },
+            "properties": {
+                "mmsi": "413875187",
+                "imo": "",
+                "shipname": "CHINACOASTGUARD13528",
+                "country": "CHINA",
+                "last_pos": "2026.07.11 18:26:07",
+                "vsl_length": 61,
+                "type_name": "Law Enforce",
+                "draught": 0.0,
+                "course": 0,
+                "speed": "0.00",
+                "ship_lat": 34.744747,
+                "ship_lon": 119.41628,
+                "last_port_name": "NINGBO",
+                "departure_port_info_portTime": "2026.07.08 16:27:00",
+                "next_port_name": "",
+                "arrival_port_info_label": "<span class=\"text-default\">CN</span><span class=\"text-default text-darker\">LYG</span>",
+                "arrival_time_datetime": "2026.07.10 21:41:00"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    119.42116,
+                    34.74868
+                ]
+            },
+            "properties": {
+                "mmsi": "413875210",
+                "imo": "",
+                "shipname": "CHINACOASTGUARD13529",
+                "country": "CHINA",
+                "last_pos": "2026.07.12 02:59:07",
+                "vsl_length": 0,
+                "type_name": "Law Enforce",
+                "draught": 0.0,
+                "course": 0,
+                "speed": "0.00",
+                "ship_lat": 34.74868,
+                "ship_lon": 119.42116,
+                "last_port_name": "LIANYUNGANG",
+                "departure_port_info_portTime": "2026.07.10 12:40:00",
+                "next_port_name": "MAJISHAN",
+                "arrival_port_info_label": "<span class=\"text-default\">CN</span><span class=\"text-default text-darker\">LYG</span>",
+                "arrival_time_datetime": "2026.07.10 20:38:00"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    119.4201,
+                    34.748398
+                ]
+            },
+            "properties": {
+                "mmsi": "413875211",
+                "imo": "",
+                "shipname": "CHINACOASTGUARD13530",
+                "country": "CHINA",
+                "last_pos": "2026.07.12 02:57:07",
+                "vsl_length": 0,
+                "type_name": "Special Mark - Sea Farm",
+                "draught": 0.0,
+                "course": 0,
+                "speed": "0.00",
+                "ship_lat": 34.748398,
+                "ship_lon": 119.4201,
+                "last_port_name": "LIANYUNGANG",
+                "departure_port_info_portTime": "2026.07.10 11:55:00",
+                "next_port_name": "XIANGSHAN",
+                "arrival_port_info_label": "<span class=\"text-default\">CN</span><span class=\"text-default text-darker\">LYG</span>",
+                "arrival_time_datetime": "2026.07.10 20:33:00"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    119.419,
+                    34.748116
+                ]
+            },
+            "properties": {
+                "mmsi": "413875212",
+                "imo": "",
+                "shipname": "CHINACOASTGUARD13531",
+                "country": "CHINA",
+                "last_pos": "2026.07.12 02:57:08",
+                "vsl_length": 120,
+                "type_name": "Law Enforce",
+                "draught": 3.5,
+                "course": 0,
+                "speed": "0.00",
+                "ship_lat": 34.748116,
+                "ship_lon": 119.419,
+                "last_port_name": "LIANYUNGANG",
+                "departure_port_info_portTime": "2026.07.10 16:05:00",
+                "next_port_name": "",
+                "arrival_port_info_label": "<span class=\"text-default\">CN</span><span class=\"text-default text-darker\">LYG</span>",
+                "arrival_time_datetime": "2026.07.10 21:27:00"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    119.41666,
+                    34.745102
+                ]
+            },
+            "properties": {
+                "mmsi": "413875213",
+                "imo": "",
+                "shipname": "CHINACOASTGUARD13532",
+                "country": "CHINA",
+                "last_pos": "2026.07.12 02:55:08",
+                "vsl_length": 0,
+                "type_name": "Law Enforce",
+                "draught": 2.3,
+                "course": 0,
+                "speed": "0.00",
+                "ship_lat": 34.745102,
+                "ship_lon": 119.41666,
+                "last_port_name": "QUSHAN",
+                "departure_port_info_portTime": "2026.07.09 05:31:00",
+                "next_port_name": "WENZHOU",
+                "arrival_port_info_label": "<span class=\"text-default\">CN</span><span class=\"text-default text-darker\">LYG</span>",
+                "arrival_time_datetime": "2026.07.10 10:44:00"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    119.41657,
+                    34.745129
+                ]
+            },
+            "properties": {
+                "mmsi": "413875214",
+                "imo": "",
+                "shipname": "CHINACOASTGUARD13533",
+                "country": "CHINA",
+                "last_pos": "2026.07.12 02:59:08",
+                "vsl_length": 2,
+                "type_name": "Law Enforce",
+                "draught": 0.0,
+                "course": 0,
+                "speed": "0.00",
+                "ship_lat": 34.745129,
+                "ship_lon": 119.41657,
+                "last_port_name": "LIANYUNGANG",
+                "departure_port_info_portTime": "2026.07.10 19:20:00",
+                "next_port_name": "TAIZHOU ANCH I",
+                "arrival_port_info_label": "<span class=\"text-default\">CN</span><span class=\"text-default text-darker\">LYG</span>",
+                "arrival_time_datetime": "2026.07.10 20:54:00"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    119.41892,
+                    34.747986
+                ]
+            },
+            "properties": {
+                "mmsi": "413875186",
+                "imo": "",
+                "shipname": "CHINACOASTGUARD13601",
+                "country": "CHINA",
+                "last_pos": "2026.07.11 20:49:08",
+                "vsl_length": 70,
+                "type_name": "Law Enforce",
+                "draught": 4.0,
+                "course": 0,
+                "speed": "0.10",
+                "ship_lat": 34.747986,
+                "ship_lon": 119.41892,
+                "last_port_name": "LIANYUNGANG",
+                "departure_port_info_portTime": "2026.07.10 21:00:00",
+                "next_port_name": "WENZHOU",
+                "arrival_port_info_label": "<span class=\"text-default\">CN</span><span class=\"text-default text-darker\">LYG</span>",
+                "arrival_time_datetime": "2026.07.10 21:29:00"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    119.41677,
+                    34.745087
+                ]
+            },
+            "properties": {
+                "mmsi": "413875215",
+                "imo": "",
+                "shipname": "CHINACOASTGUARD13534",
+                "country": "CHINA",
+                "last_pos": "2026.07.12 02:56:09",
+                "vsl_length": 60,
+                "type_name": "Pleasure Craft",
+                "draught": 2.0,
+                "course": 0,
+                "speed": "0.00",
+                "ship_lat": 34.745087,
+                "ship_lon": 119.41677,
+                "last_port_name": "ZHOUSHAN",
+                "departure_port_info_portTime": "2026.07.08 14:30:00",
+                "next_port_name": "",
+                "arrival_port_info_label": "<span class=\"text-default\">CN</span><span class=\"text-default text-darker\">LYG</span>",
+                "arrival_time_datetime": "2026.07.10 10:04:00"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    119.42124,
+                    34.748566
+                ]
+            },
+            "properties": {
+                "mmsi": "413875128",
+                "imo": "",
+                "shipname": "CHINACOASTGUARD13604",
+                "country": "CHINA",
+                "last_pos": "2026.07.11 08:39:10",
+                "vsl_length": 68,
+                "type_name": "Law Enforce",
+                "draught": 4.0,
+                "course": 0,
+                "speed": "0.00",
+                "ship_lat": 34.748566,
+                "ship_lon": 119.42124,
+                "last_port_name": "LIANYUNGANG",
+                "departure_port_info_portTime": "2026.07.10 20:03:00",
+                "next_port_name": "ZHOUSHAN",
+                "arrival_port_info_label": "<span class=\"text-default\">CN</span><span class=\"text-default text-darker\">LYG</span>",
+                "arrival_time_datetime": "2026.07.10 20:56:00"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    117.07435,
+                    23.503969
+                ]
+            },
+            "properties": {
+                "mmsi": "413875290",
+                "imo": "",
+                "shipname": "CHINACOASTGUARD14603",
+                "country": "CHINA",
+                "last_pos": "2026.07.11 11:10:20",
+                "vsl_length": 77,
+                "type_name": "Law Enforce",
+                "draught": 0.0,
+                "course": 0,
+                "speed": "0.40",
+                "ship_lat": 23.503969,
+                "ship_lon": 117.07435,
+                "last_port_name": "XIAMEN",
+                "departure_port_info_portTime": "2026.07.09 09:14:00",
+                "next_port_name": "",
+                "arrival_port_info_label": "",
+                "arrival_time_datetime": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.59204,
+                    22.801794
+                ]
+            },
+            "properties": {
+                "mmsi": "413875549",
+                "imo": "",
+                "shipname": "CHINACOASTGUARD21504",
+                "country": "CHINA",
+                "last_pos": "2026.07.11 17:49:33",
+                "vsl_length": 0,
+                "type_name": "Law Enforce",
+                "draught": 0.0,
+                "course": "188",
+                "speed": "7.10",
+                "ship_lat": 22.801794,
+                "ship_lon": 113.59204,
+                "last_port_name": "NANSHA",
+                "departure_port_info_portTime": "2026.07.08 18:11:00",
+                "next_port_name": "",
+                "arrival_port_info_label": "",
+                "arrival_time_datetime": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.49763,
+                    22.946329
+                ]
+            },
+            "properties": {
+                "mmsi": "413875551",
+                "imo": "",
+                "shipname": "CHINACOASTGUARD21506",
+                "country": "CHINA",
+                "last_pos": "2026.07.12 02:52:33",
+                "vsl_length": 42,
+                "type_name": "Law Enforce",
+                "draught": 1.6,
+                "course": 0,
+                "speed": "0.00",
+                "ship_lat": 22.946329,
+                "ship_lon": 113.49763,
+                "last_port_name": "LIANHUASHAN",
+                "departure_port_info_portTime": "2026.07.05 10:37:00",
+                "next_port_name": "GUANGZHOU",
+                "arrival_port_info_label": "<span class=\"text-default\">CN</span><span class=\"text-default text-darker\">LIJ</span>",
+                "arrival_time_datetime": "2026.07.05 10:37:00"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.88258,
+                    22.472277
+                ]
+            },
+            "properties": {
+                "mmsi": "412021513",
+                "imo": "",
+                "shipname": "CHINACOASTGUARD21513",
+                "country": "CHINA",
+                "last_pos": "2026.07.11 18:13:34",
+                "vsl_length": 42,
+                "type_name": "Law Enforce",
+                "draught": 1.6,
+                "course": 0,
+                "speed": "0.00",
+                "ship_lat": 22.472277,
+                "ship_lon": 113.88258,
+                "last_port_name": "CHIWAN",
+                "departure_port_info_portTime": "2026.06.23 07:26:00",
+                "next_port_name": "NEW YORK",
+                "arrival_port_info_label": "<span class=\"text-default\">CN</span><span class=\"text-default text-darker\">CWN</span>",
+                "arrival_time_datetime": "2026.07.11 17:34:00"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    110.40345,
+                    21.258871
+                ]
+            },
+            "properties": {
+                "mmsi": "413875579",
+                "imo": "",
+                "shipname": "CHINACOASTGUARD21534",
+                "country": "CHINA",
+                "last_pos": "2026.07.11 08:52:39",
+                "vsl_length": 0,
+                "type_name": "Law Enforce",
+                "draught": 0.0,
+                "course": 0,
+                "speed": "0.00",
+                "ship_lat": 21.258871,
+                "ship_lon": 110.40345,
+                "last_port_name": "ZHUHAI",
+                "departure_port_info_portTime": "2026.07.02 10:47:00",
+                "next_port_name": "",
+                "arrival_port_info_label": "<span class=\"text-default\">CN</span><span class=\"text-default text-darker\">ZHA</span>",
+                "arrival_time_datetime": "2026.07.08 14:13:00"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.59104,
+                    22.906752
+                ]
+            },
+            "properties": {
+                "mmsi": "413875581",
+                "imo": "",
+                "shipname": "CHINACOASTGUARD21536",
+                "country": "CHINA",
+                "last_pos": "2026.07.11 08:36:41",
+                "vsl_length": 0,
+                "type_name": "Law Enforce",
+                "draught": 0.0,
+                "course": 0,
+                "speed": "0.10",
+                "ship_lat": 22.906752,
+                "ship_lon": 113.59104,
+                "last_port_name": "ZHANJIANG",
+                "departure_port_info_portTime": "2026.06.24 09:36:00",
+                "next_port_name": "",
+                "arrival_port_info_label": "<span class=\"text-default\">CN</span><span class=\"text-default text-darker\">DGG</span>",
+                "arrival_time_datetime": "2026.06.25 16:45:00"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    116.61552,
+                    23.342684
+                ]
+            },
+            "properties": {
+                "mmsi": "413875580",
+                "imo": "",
+                "shipname": "CHINACOASTGUARD21535",
+                "country": "CHINA",
+                "last_pos": "2026.07.11 07:05:41",
+                "vsl_length": 60,
+                "type_name": "Law Enforce",
+                "draught": 0.0,
+                "course": "286",
+                "speed": "7.50",
+                "ship_lat": 23.342684,
+                "ship_lon": 116.61552,
+                "last_port_name": "SHANTOU",
+                "departure_port_info_portTime": "2026.06.26 11:49:00",
+                "next_port_name": "",
+                "arrival_port_info_label": "<span class=\"text-default\">CN</span><span class=\"text-default text-darker\">STG</span>",
+                "arrival_time_datetime": "2026.07.03 11:47:00"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.50483,
+                    22.161671
+                ]
+            },
+            "properties": {
+                "mmsi": "413875582",
+                "imo": "",
+                "shipname": "HJ21537",
+                "country": "CHINA",
+                "last_pos": "2026.07.12 02:56:41",
+                "vsl_length": 41,
+                "type_name": "Law Enforce",
+                "draught": 1.7,
+                "course": 0,
+                "speed": "0.00",
+                "ship_lat": 22.161671,
+                "ship_lon": 113.50483,
+                "last_port_name": "HONGWAN",
+                "departure_port_info_portTime": "2026.06.30 11:04:00",
+                "next_port_name": "GUISHAN ANCH",
+                "arrival_port_info_label": "<span class=\"text-default\">CN</span><span class=\"text-default text-darker\">HGW</span>",
+                "arrival_time_datetime": "2026.06.30 17:52:00"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    110.40338,
+                    21.258797
+                ]
+            },
+            "properties": {
+                "mmsi": "413875589",
+                "imo": "",
+                "shipname": "CHINACOASTGUARD21544",
+                "country": "CHINA",
+                "last_pos": "2026.07.11 09:20:42",
+                "vsl_length": 55,
+                "type_name": "Law Enforce",
+                "draught": 0.0,
+                "course": 0,
+                "speed": "0.00",
+                "ship_lat": 21.258797,
+                "ship_lon": 110.40338,
+                "last_port_name": "ZHANJIANG",
+                "departure_port_info_portTime": "2026.07.01 14:07:00",
+                "next_port_name": "",
+                "arrival_port_info_label": "<span class=\"text-default\">CN</span><span class=\"text-default text-darker\">ZHA</span>",
+                "arrival_time_datetime": "2026.07.08 12:32:00"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.59104,
+                    22.906761
+                ]
+            },
+            "properties": {
+                "mmsi": "413875586",
+                "imo": "",
+                "shipname": "CHINACOASTGUARD21541",
+                "country": "CHINA",
+                "last_pos": "2026.07.11 19:16:42",
+                "vsl_length": 30,
+                "type_name": "Law Enforce",
+                "draught": 0.0,
+                "course": 0,
+                "speed": "0.00",
+                "ship_lat": 22.906761,
+                "ship_lon": 113.59104,
+                "last_port_name": "HUIZHOU",
+                "departure_port_info_portTime": "2026.06.21 07:18:00",
+                "next_port_name": "",
+                "arrival_port_info_label": "<span class=\"text-default\">CN</span><span class=\"text-default text-darker\">DGG</span>",
+                "arrival_time_datetime": "2026.06.21 15:03:00"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    114.02376,
+                    22.102371
+                ]
+            },
+            "properties": {
+                "mmsi": "413875594",
+                "imo": "",
+                "shipname": "CHINACOASTGUARD21549",
+                "country": "CHINA",
+                "last_pos": "2026.07.11 17:05:43",
+                "vsl_length": 0,
+                "type_name": "Law Enforce",
+                "draught": 0.0,
+                "course": 0,
+                "speed": "0.00",
+                "ship_lat": 22.102371,
+                "ship_lon": 114.02376,
+                "last_port_name": "WAI LINGDING ISLAND",
+                "departure_port_info_portTime": "2026.07.11 08:40:00",
+                "next_port_name": "",
+                "arrival_port_info_label": "WAI LINGDING ISLAND [CN]",
+                "arrival_time_datetime": "2026.07.11 17:02:00"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    114.02379,
+                    22.102478
+                ]
+            },
+            "properties": {
+                "mmsi": "413875626",
+                "imo": "",
+                "shipname": "CHINACOASTGUARD21561",
+                "country": "CHINA",
+                "last_pos": "2026.07.12 02:57:45",
+                "vsl_length": 60,
+                "type_name": "Law Enforce",
+                "draught": 4.6,
+                "course": 0,
+                "speed": "0.00",
+                "ship_lat": 22.102478,
+                "ship_lon": 114.02379,
+                "last_port_name": "HONGWAN",
+                "departure_port_info_portTime": "2026.07.11 08:41:00",
+                "next_port_name": "",
+                "arrival_port_info_label": "WAI LINGDING ISLAND [CN]",
+                "arrival_time_datetime": "2026.07.11 16:30:00"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    111.81462,
+                    21.731035
+                ]
+            },
+            "properties": {
+                "mmsi": "413875623",
+                "imo": "",
+                "shipname": "CHINACOASTGUARD21566",
+                "country": "CHINA",
+                "last_pos": "2026.07.12 02:56:46",
+                "vsl_length": 75,
+                "type_name": "Military Ops",
+                "draught": 0.0,
+                "course": 0,
+                "speed": "0.00",
+                "ship_lat": 21.731035,
+                "ship_lon": 111.81462,
+                "last_port_name": "YANGJIANG",
+                "departure_port_info_portTime": "2026.07.08 11:02:00",
+                "next_port_name": "YANGJIANG",
+                "arrival_port_info_label": "<span class=\"text-default\">CN</span><span class=\"text-default text-darker\">YJI</span>",
+                "arrival_time_datetime": "2026.07.08 17:33:00"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.93795,
+                    22.482546
+                ]
+            },
+            "properties": {
+                "mmsi": "413875633",
+                "imo": "",
+                "shipname": "CHINACOASTGUARD21569",
+                "country": "CHINA",
+                "last_pos": "2026.07.12 02:30:46",
+                "vsl_length": 18,
+                "type_name": "Law Enforce",
+                "draught": 0.0,
+                "course": 0,
+                "speed": "0.00",
+                "ship_lat": 22.482546,
+                "ship_lon": 113.93795,
+                "last_port_name": "HUANGPU",
+                "departure_port_info_portTime": "2026.07.04 09:38:00",
+                "next_port_name": "ZHONGSHAN",
+                "arrival_port_info_label": "<span class=\"text-default\">CN</span><span class=\"text-default text-darker\">ZSN</span>",
+                "arrival_time_datetime": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.56297,
+                    22.744843
+                ]
+            },
+            "properties": {
+                "mmsi": "413875635",
+                "imo": "",
+                "shipname": "CCG21571",
+                "country": "CHINA",
+                "last_pos": "2026.07.11 17:22:47",
+                "vsl_length": 0,
+                "type_name": "Military Ops",
+                "draught": 2.6,
+                "course": 0,
+                "speed": "0.00",
+                "ship_lat": 22.744843,
+                "ship_lon": 113.56297,
+                "last_port_name": "LIJIANG",
+                "departure_port_info_portTime": "2026.07.11 15:54:00",
+                "next_port_name": "",
+                "arrival_port_info_label": "YANTIANGANG",
+                "arrival_time_datetime": "2026.07.24 18:44:00"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    111.81469,
+                    21.731024
+                ]
+            },
+            "properties": {
+                "mmsi": "413875637",
+                "imo": "",
+                "shipname": "CHINACOASTGUARD21573",
+                "country": "CHINA",
+                "last_pos": "2026.07.11 09:18:47",
+                "vsl_length": 80,
+                "type_name": "Military Ops",
+                "draught": 2.6,
+                "course": 0,
+                "speed": "0.00",
+                "ship_lat": 21.731024,
+                "ship_lon": 111.81469,
+                "last_port_name": "HONGWAN",
+                "departure_port_info_portTime": "2026.07.05 13:12:00",
+                "next_port_name": "",
+                "arrival_port_info_label": "<span class=\"text-default\">CN</span><span class=\"text-default text-darker\">YJI</span>",
+                "arrival_time_datetime": "2026.07.06 11:58:00"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    110.4097,
+                    21.285828
+                ]
+            },
+            "properties": {
+                "mmsi": "413875430",
+                "imo": "",
+                "shipname": "CCG21581",
+                "country": "CHINA",
+                "last_pos": "2026.07.12 02:46:48",
+                "vsl_length": 65,
+                "type_name": "Military Ops",
+                "draught": 0.0,
+                "course": 0,
+                "speed": "0.00",
+                "ship_lat": 21.285828,
+                "ship_lon": 110.4097,
+                "last_port_name": "TAISHAN POWER PLANT",
+                "departure_port_info_portTime": "2026.07.06 07:13:00",
+                "next_port_name": "ZHANJIANG",
+                "arrival_port_info_label": "<span class=\"text-default\">CN</span><span class=\"text-default text-darker\">ZHA</span>",
+                "arrival_time_datetime": "2026.07.06 14:14:00"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    113.83441,
+                    22.2663
+                ]
+            },
+            "properties": {
+                "mmsi": "413875607",
+                "imo": "",
+                "shipname": "CHINACOASTGUARD21603",
+                "country": "CHINA",
+                "last_pos": "2026.07.12 02:54:49",
+                "vsl_length": 0,
+                "type_name": "Law Enforce",
+                "draught": 0.0,
+                "course": 0,
+                "speed": "0.00",
+                "ship_lat": 22.2663,
+                "ship_lon": 113.83441,
+                "last_port_name": "CHIWAN",
+                "departure_port_info_portTime": "2026.07.08 15:30:00",
+                "next_port_name": "",
+                "arrival_port_info_label": "",
+                "arrival_time_datetime": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    108.2114,
+                    21.511917
+                ]
+            },
+            "properties": {
+                "mmsi": "413875666",
+                "imo": "",
+                "shipname": "CHINACOASTGUARD22507",
+                "country": "CHINA",
+                "last_pos": "2026.07.11 12:49:54",
+                "vsl_length": 52,
+                "type_name": "Law Enforce",
+                "draught": 2.8,
+                "course": 0,
+                "speed": "0.00",
+                "ship_lat": 21.511917,
+                "ship_lon": 108.2114,
+                "last_port_name": "FANGCHENG",
+                "departure_port_info_portTime": "2026.07.11 09:54:00",
+                "next_port_name": "",
+                "arrival_port_info_label": "",
+                "arrival_time_datetime": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    108.65862,
+                    21.63658
+                ]
+            },
+            "properties": {
+                "mmsi": "413875655",
+                "imo": "",
+                "shipname": "CHINACOASTGUARD22510",
+                "country": "CHINA",
+                "last_pos": "2026.07.12 01:15:55",
+                "vsl_length": 46,
+                "type_name": "Law Enforce",
+                "draught": 0.0,
+                "course": "33",
+                "speed": "0.80",
+                "ship_lat": 21.63658,
+                "ship_lon": 108.65862,
+                "last_port_name": "QINZHOU",
+                "departure_port_info_portTime": "2026.04.04 17:09:00",
+                "next_port_name": "",
+                "arrival_port_info_label": "<span class=\"text-default\">CN</span><span class=\"text-default text-darker\">QZH</span>",
+                "arrival_time_datetime": "2026.05.31 08:41:00"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    111.69199,
+                    16.496927
+                ]
+            },
+            "properties": {
+                "mmsi": "413875678",
+                "imo": "",
+                "shipname": "CHINACOASTGUARD22512",
+                "country": "CHINA",
+                "last_pos": "2026.07.11 09:06:55",
+                "vsl_length": 0,
+                "type_name": "Law Enforce",
+                "draught": 6.2,
+                "course": "114",
+                "speed": "1.70",
+                "ship_lat": 16.496927,
+                "ship_lon": 111.69199,
+                "last_port_name": "SANYA",
+                "departure_port_info_portTime": "2026.07.06 09:38:00",
+                "next_port_name": "FANGCHENG",
+                "arrival_port_info_label": "<span class=\"text-default\">CN</span><span class=\"text-default text-darker\">FAN</span>",
+                "arrival_time_datetime": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    109.01624,
+                    21.301697
+                ]
+            },
+            "properties": {
+                "mmsi": "413875682",
+                "imo": "",
+                "shipname": "CHINACOASTGUARD22518",
+                "country": "CHINA",
+                "last_pos": "2026.07.12 02:58:56",
+                "vsl_length": 0,
+                "type_name": "Military Ops",
+                "draught": 0.0,
+                "course": "343",
+                "speed": "21.80",
+                "ship_lat": 21.301697,
+                "ship_lon": 109.01624,
+                "last_port_name": "WEIZHOU",
+                "departure_port_info_portTime": "2026.07.12 02:21:00",
+                "next_port_name": "BEIHAI",
+                "arrival_port_info_label": "<span class=\"text-default\">CN</span><span class=\"text-default text-darker\">BHY</span>",
+                "arrival_time_datetime": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    109.08012,
+                    21.485527
+                ]
+            },
+            "properties": {
+                "mmsi": "701123487",
+                "imo": "",
+                "shipname": "CHINACOASTGUARD22515",
+                "country": "ARGENTINA",
+                "last_pos": "2026.07.11 08:45:57",
+                "vsl_length": 0,
+                "type_name": "Pleasure Craft",
+                "draught": 2.5,
+                "course": 0,
+                "speed": "0.00",
+                "ship_lat": 21.485527,
+                "ship_lon": 109.08012,
+                "last_port_name": "QINZHOU",
+                "departure_port_info_portTime": "2026.07.08 13:08:00",
+                "next_port_name": "",
+                "arrival_port_info_label": "<span class=\"text-default\">CN</span><span class=\"text-default text-darker\">BHY</span>",
+                "arrival_time_datetime": "2026.07.08 15:10:00"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    110.32368,
+                    20.052553
+                ]
+            },
+            "properties": {
+                "mmsi": "413875688",
+                "imo": "",
+                "shipname": "CHINACOASTGUARD23502",
+                "country": "CHINA",
+                "last_pos": "2026.07.11 20:24:01",
+                "vsl_length": 79,
+                "type_name": "Law Enforce",
+                "draught": 0.0,
+                "course": 0,
+                "speed": "0.00",
+                "ship_lat": 20.052553,
+                "ship_lon": 110.32368,
+                "last_port_name": "HAIKOU",
+                "departure_port_info_portTime": "2026.06.22 13:00:00",
+                "next_port_name": "HAIKOU",
+                "arrival_port_info_label": "<span class=\"text-default\">CN</span><span class=\"text-default text-darker\">HAK</span>",
+                "arrival_time_datetime": "2026.06.22 17:28:00"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    109.49388,
+                    18.233974
+                ]
+            },
+            "properties": {
+                "mmsi": "400046002",
+                "imo": "",
+                "shipname": "CHINACOASTGUARD23506",
+                "country": "",
+                "last_pos": "2026.07.11 08:51:01",
+                "vsl_length": 59,
+                "type_name": "Law Enforce",
+                "draught": 0.1,
+                "course": 0,
+                "speed": "0.10",
+                "ship_lat": 18.233974,
+                "ship_lon": 109.49388,
+                "last_port_name": "SANYA",
+                "departure_port_info_portTime": "2026.07.10 09:12:00",
+                "next_port_name": "SANYA",
+                "arrival_port_info_label": "<span class=\"text-default\">CN</span><span class=\"text-default text-darker\">SYX</span>",
+                "arrival_time_datetime": "2026.07.10 09:24:00"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    119.7244,
+                    39.940887
+                ]
+            },
+            "properties": {
+                "mmsi": "413875742",
+                "imo": "",
+                "shipname": "CHINACOASTGUARD31519",
+                "country": "CHINA",
+                "last_pos": "2026.07.11 18:39:04",
+                "vsl_length": 0,
+                "type_name": "Law Enforce",
+                "draught": 2.2,
+                "course": 0,
+                "speed": "0.10",
+                "ship_lat": 39.940887,
+                "ship_lon": 119.7244,
+                "last_port_name": "QINHUANGDAO",
+                "departure_port_info_portTime": "2026.07.10 06:50:00",
+                "next_port_name": "QINHUANGDAO",
+                "arrival_port_info_label": "<span class=\"text-default\">CN</span><span class=\"text-default text-darker\">SHP</span>",
+                "arrival_time_datetime": "2026.07.11 18:22:00"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    109.53578,
+                    18.221951
+                ]
+            },
+            "properties": {
+                "mmsi": "412023518",
+                "imo": "",
+                "shipname": "CHINACOASTGUARD23518",
+                "country": "CHINA",
+                "last_pos": "2026.07.12 02:34:04",
+                "vsl_length": 60,
+                "type_name": "Law Enforce",
+                "draught": 0.0,
+                "course": 0,
+                "speed": "0.00",
+                "ship_lat": 18.221951,
+                "ship_lon": 109.53578,
+                "last_port_name": "HAIKOU",
+                "departure_port_info_portTime": "2026.05.30 08:20:00",
+                "next_port_name": "SANYA ANCH",
+                "arrival_port_info_label": "<span class=\"text-default\">CN</span><span class=\"text-default text-darker\">SYX</span>",
+                "arrival_time_datetime": "2026.07.08 16:02:00"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    108.67416,
+                    21.598089
+                ]
+            },
+            "properties": {
+                "mmsi": "413875685",
+                "imo": "",
+                "shipname": "CHINACOASTGUARD23601",
+                "country": "CHINA",
+                "last_pos": "2026.07.11 08:36:06",
+                "vsl_length": 64,
+                "type_name": "Law Enforce",
+                "draught": 2.8,
+                "course": "1",
+                "speed": "0.50",
+                "ship_lat": 21.598089,
+                "ship_lon": 108.67416,
+                "last_port_name": "QINZHOU",
+                "departure_port_info_portTime": "2025.09.02 09:45:00",
+                "next_port_name": "HAIKOU",
+                "arrival_port_info_label": "<span class=\"text-default\">CN</span><span class=\"text-default text-darker\">QZH</span>",
+                "arrival_time_datetime": "2025.09.02 10:53:00"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    109.80439,
+                    17.855789
+                ]
+            },
+            "properties": {
+                "mmsi": "413875711",
+                "imo": "",
+                "shipname": "MADE IN CHINA L",
+                "country": "CHINA",
+                "last_pos": "2026.07.12 02:25:06",
+                "vsl_length": 61,
+                "type_name": "Law Enforce",
+                "draught": 3.0,
+                "course": "145",
+                "speed": "2.00",
+                "ship_lat": 17.855789,
+                "ship_lon": 109.80439,
+                "last_port_name": "SANYA",
+                "departure_port_info_portTime": "2026.07.11 03:50:00",
+                "next_port_name": "",
+                "arrival_port_info_label": "TAIWAN",
+                "arrival_time_datetime": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    124.15002,
+                    39.795956
+                ]
+            },
+            "properties": {
+                "mmsi": "413875778",
+                "imo": "",
+                "shipname": "CHINCOASTGUARD31503",
+                "country": "CHINA",
+                "last_pos": "2026.07.12 02:39:07",
+                "vsl_length": 41,
+                "type_name": "Law Enforce",
+                "draught": 1.7,
+                "course": 0,
+                "speed": "0.00",
+                "ship_lat": 39.795956,
+                "ship_lon": 124.15002,
+                "last_port_name": "DANDONG",
+                "departure_port_info_portTime": "2026.05.02 08:00:00",
+                "next_port_name": "LUSHUN",
+                "arrival_port_info_label": "<span class=\"text-default\">CN</span><span class=\"text-default text-darker\">DDG</span>",
+                "arrival_time_datetime": "2026.05.02 17:53:00"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    124.16412,
+                    39.778515
+                ]
+            },
+            "properties": {
+                "mmsi": "413875816",
+                "imo": "",
+                "shipname": "CHINACOASTGUARD31504",
+                "country": "CHINA",
+                "last_pos": "2026.07.11 16:28:07",
+                "vsl_length": 50,
+                "type_name": "Unspecified",
+                "draught": 3.2,
+                "course": "341",
+                "speed": "6.80",
+                "ship_lat": 39.778515,
+                "ship_lon": 124.16412,
+                "last_port_name": "DANDONG",
+                "departure_port_info_portTime": "2026.07.11 09:08:00",
+                "next_port_name": "DANDONG",
+                "arrival_port_info_label": "<span class=\"text-default\">CN</span><span class=\"text-default text-darker\">DDG</span>",
+                "arrival_time_datetime": "2026.07.11 10:28:00"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    117.87383,
+                    38.31514
+                ]
+            },
+            "properties": {
+                "mmsi": "4131402",
+                "imo": "",
+                "shipname": "VTS 4131402",
+                "country": "",
+                "last_pos": "2026.07.11 17:24:11",
+                "vsl_length": 0,
+                "type_name": "Manned VTS",
+                "draught": 0.0,
+                "course": 0,
+                "speed": "",
+                "ship_lat": 38.31514,
+                "ship_lon": 117.87383,
+                "last_port_name": "HUANGHUA",
+                "departure_port_info_portTime": "2015.08.31 18:05:00",
+                "next_port_name": "",
+                "arrival_port_info_label": "<span class=\"text-default\">CN</span><span class=\"text-default text-darker\">HUH</span>",
+                "arrival_time_datetime": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    119.72436,
+                    39.940041
+                ]
+            },
+            "properties": {
+                "mmsi": "413875846",
+                "imo": "",
+                "shipname": "CHINACOASTGUARD32602",
+                "country": "CHINA",
+                "last_pos": "2026.07.11 22:13:15",
+                "vsl_length": 60,
+                "type_name": "Law Enforce",
+                "draught": 3.0,
+                "course": 0,
+                "speed": "0.00",
+                "ship_lat": 39.940041,
+                "ship_lon": 119.72436,
+                "last_port_name": "QINHUANGDAO",
+                "departure_port_info_portTime": "2026.07.07 06:43:00",
+                "next_port_name": "QINHUANGDAO ANCH",
+                "arrival_port_info_label": "<span class=\"text-default\">CN</span><span class=\"text-default text-darker\">SHP</span>",
+                "arrival_time_datetime": "2026.07.10 19:37:00"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    117.72059,
+                    38.9594
+                ]
+            },
+            "properties": {
+                "mmsi": "413875902",
+                "imo": "",
+                "shipname": "CHINACOASTGUARD33503",
+                "country": "CHINA",
+                "last_pos": "2026.07.11 09:41:16",
+                "vsl_length": 0,
+                "type_name": "Unspecified",
+                "draught": 1.5,
+                "course": 0,
+                "speed": "0.00",
+                "ship_lat": 38.9594,
+                "ship_lon": 117.72059,
+                "last_port_name": "TIANJIN",
+                "departure_port_info_portTime": "2026.07.10 13:38:00",
+                "next_port_name": "JINGTANG",
+                "arrival_port_info_label": "<span class=\"text-default\">CN</span><span class=\"text-default text-darker\">TXG</span>",
+                "arrival_time_datetime": "2026.07.10 15:19:00"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    119.57796,
+                    39.82122
+                ]
+            },
+            "properties": {
+                "mmsi": "413875912",
+                "imo": "",
+                "shipname": "CHINACOASTGUARD33505",
+                "country": "CHINA",
+                "last_pos": "2026.07.12 03:00:16",
+                "vsl_length": 12,
+                "type_name": "Other",
+                "draught": 2.2,
+                "course": "29",
+                "speed": "1.50",
+                "ship_lat": 39.82122,
+                "ship_lon": 119.57796,
+                "last_port_name": "QINHUANGDAO",
+                "departure_port_info_portTime": "2026.07.11 06:42:00",
+                "next_port_name": "QINHUANGDAO ANCH",
+                "arrival_port_info_label": "QINHUANGDAO ANCH [CN]",
+                "arrival_time_datetime": "2026.07.11 06:42:00"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    122.1316,
+                    37.492672
+                ]
+            },
+            "properties": {
+                "mmsi": "413875921",
+                "imo": "",
+                "shipname": "CHINACOASTGUARD34505",
+                "country": "CHINA",
+                "last_pos": "2026.07.12 02:58:18",
+                "vsl_length": 0,
+                "type_name": "Law Enforce",
+                "draught": 0.0,
+                "course": 0,
+                "speed": "0.00",
+                "ship_lat": 37.492672,
+                "ship_lon": 122.1316,
+                "last_port_name": "WEIHAI",
+                "departure_port_info_portTime": "2026.07.07 09:41:00",
+                "next_port_name": "WEIHAI ANCH",
+                "arrival_port_info_label": "<span class=\"text-default\">CN</span><span class=\"text-default text-darker\">WEI</span>",
+                "arrival_time_datetime": "2026.07.07 15:50:00"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    120.55117,
+                    35.883041
+                ]
+            },
+            "properties": {
+                "mmsi": "413875922",
+                "imo": "",
+                "shipname": "CHINACOASTGUARD34506",
+                "country": "CHINA",
+                "last_pos": "2026.07.11 20:58:18",
+                "vsl_length": 50,
+                "type_name": "Tug",
+                "draught": 1.5,
+                "course": "71",
+                "speed": "12.10",
+                "ship_lat": 35.883041,
+                "ship_lon": 120.55117,
+                "last_port_name": "JIMIYA",
+                "departure_port_info_portTime": "2026.07.11 18:54:00",
+                "next_port_name": "QINGDAO",
+                "arrival_port_info_label": "<span class=\"text-default\">CN</span><span class=\"text-default text-darker\">QDG</span>",
+                "arrival_time_datetime": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    118.94956,
+                    38.087532
+                ]
+            },
+            "properties": {
+                "mmsi": "413875931",
+                "imo": "",
+                "shipname": "CHINACOASTGUARD34515",
+                "country": "CHINA",
+                "last_pos": "2026.07.12 02:49:20",
+                "vsl_length": 50,
+                "type_name": "Law Enforce",
+                "draught": 0.0,
+                "course": 0,
+                "speed": "0.10",
+                "ship_lat": 38.087532,
+                "ship_lon": 118.94956,
+                "last_port_name": "WEIHAI",
+                "departure_port_info_portTime": "2026.06.04 21:12:00",
+                "next_port_name": "DONGYING",
+                "arrival_port_info_label": "<span class=\"text-default\">CN</span><span class=\"text-default text-darker\">DGY</span>",
+                "arrival_time_datetime": "2026.07.02 14:18:00"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -96.134483,
+                    19.209196
+                ]
+            },
+            "properties": {
+                "mmsi": "345160005",
+                "imo": "9289233",
+                "shipname": "SAAM ZAPOTECA",
+                "country": "MEXICO",
+                "last_pos": "2026.07.12 03:00:20",
+                "vsl_length": 31,
+                "type_name": "Tug",
+                "draught": 4.5,
+                "course": "338",
+                "speed": "2.00",
+                "ship_lat": 19.209196,
+                "ship_lon": -96.134483,
+                "last_port_name": "VERACRUZ",
+                "departure_port_info_portTime": "2026.07.12 02:40:00",
+                "next_port_name": "VERACRUZ",
+                "arrival_port_info_label": "<span class=\"text-default\">MX</span><span class=\"text-default text-darker\">VER</span>",
+                "arrival_time_datetime": "2026.07.12 02:49:00"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    119.72433,
+                    39.939384
+                ]
+            },
+            "properties": {
+                "mmsi": "413875933",
+                "imo": "",
+                "shipname": "CHINACOASTGUARD34517",
+                "country": "CHINA",
+                "last_pos": "2026.07.11 09:30:21",
+                "vsl_length": 57,
+                "type_name": "Law Enforce",
+                "draught": 1.6,
+                "course": 0,
+                "speed": "0.40",
+                "ship_lat": 39.939384,
+                "ship_lon": 119.72433,
+                "last_port_name": "QINHUANGDAO",
+                "departure_port_info_portTime": "2026.07.10 06:47:00",
+                "next_port_name": "QINHUANGDAO",
+                "arrival_port_info_label": "<span class=\"text-default\">CN</span><span class=\"text-default text-darker\">SHP</span>",
+                "arrival_time_datetime": "2026.07.10 21:46:00"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    121.38725,
+                    37.547958
+                ]
+            },
+            "properties": {
+                "mmsi": "421034519",
+                "imo": "",
+                "shipname": "CHINACOASTGUARD34519",
+                "country": "",
+                "last_pos": "2026.07.11 21:18:22",
+                "vsl_length": 44,
+                "type_name": "Law Enforce",
+                "draught": 4.0,
+                "course": 0,
+                "speed": "0.20",
+                "ship_lat": 37.547958,
+                "ship_lon": 121.38725,
+                "last_port_name": "YANTAI",
+                "departure_port_info_portTime": "2026.07.11 20:15:00",
+                "next_port_name": "YANTAI",
+                "arrival_port_info_label": "<span class=\"text-default\">CN</span><span class=\"text-default text-darker\">YTG</span>",
+                "arrival_time_datetime": "2026.07.11 20:54:00"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    109.21804,
+                    19.728294
+                ]
+            },
+            "properties": {
+                "mmsi": "412051420",
+                "imo": "",
+                "shipname": "YANHAIXIAOTUO 10",
+                "country": "CHINA",
+                "last_pos": "2026.07.12 02:59:23",
+                "vsl_length": 38,
+                "type_name": "Tug",
+                "draught": 4.8,
+                "course": 0,
+                "speed": "0.00",
+                "ship_lat": 19.728294,
+                "ship_lon": 109.21804,
+                "last_port_name": "YANGPU",
+                "departure_port_info_portTime": "2026.06.29 06:46:00",
+                "next_port_name": "YANGPU",
+                "arrival_port_info_label": "<span class=\"text-default\">CN</span><span class=\"text-default text-darker\">YPG</span>",
+                "arrival_time_datetime": "2026.07.02 10:25:00"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    122.6588,
+                    37.497536
+                ]
+            },
+            "properties": {
+                "mmsi": "413875938",
+                "imo": "",
+                "shipname": "CHINACOASTGUARD34522",
+                "country": "CHINA",
+                "last_pos": "2026.07.12 02:41:23",
+                "vsl_length": 39,
+                "type_name": "Law Enforce",
+                "draught": 2.4,
+                "course": "282",
+                "speed": "14.10",
+                "ship_lat": 37.497536,
+                "ship_lon": 122.6588,
+                "last_port_name": "SHIDAO",
+                "departure_port_info_portTime": "2026.07.11 23:07:00",
+                "next_port_name": "SHIDAO",
+                "arrival_port_info_label": "<span class=\"text-default\">CN</span><span class=\"text-default text-darker\">SHD</span>",
+                "arrival_time_datetime": "2026.07.15 10:27:00"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    123.96863,
+                    38.443695
+                ]
+            },
+            "properties": {
+                "mmsi": "413876003",
+                "imo": "",
+                "shipname": "CCG 34528",
+                "country": "CHINA",
+                "last_pos": "2026.07.11 14:20:24",
+                "vsl_length": 60,
+                "type_name": "Law Enforce",
+                "draught": 4.0,
+                "course": "193",
+                "speed": "4.90",
+                "ship_lat": 38.443695,
+                "ship_lon": 123.96863,
+                "last_port_name": "WEIHAI",
+                "departure_port_info_portTime": "2026.07.08 08:57:00",
+                "next_port_name": "WEIHAI",
+                "arrival_port_info_label": "<span class=\"text-default\">CN</span><span class=\"text-default text-darker\">WEI</span>",
+                "arrival_time_datetime": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    120.66752,
+                    35.943069
+                ]
+            },
+            "properties": {
+                "mmsi": "413875941",
+                "imo": "",
+                "shipname": "CHINACOASTGUARD34525",
+                "country": "CHINA",
+                "last_pos": "2026.07.11 21:13:24",
+                "vsl_length": 74,
+                "type_name": "Unspecified",
+                "draught": 0.0,
+                "course": "61",
+                "speed": "17.20",
+                "ship_lat": 35.943069,
+                "ship_lon": 120.66752,
+                "last_port_name": "RIZHAO",
+                "departure_port_info_portTime": "2026.07.11 17:27:00",
+                "next_port_name": "",
+                "arrival_port_info_label": "",
+                "arrival_time_datetime": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    121.39057,
+                    37.550476
+                ]
+            },
+            "properties": {
+                "mmsi": "413876001",
+                "imo": "",
+                "shipname": "CHINACOASTGUARD34526",
+                "country": "CHINA",
+                "last_pos": "2026.07.12 00:29:24",
+                "vsl_length": 0,
+                "type_name": "Law Enforce",
+                "draught": 0.0,
+                "course": 0,
+                "speed": "0.00",
+                "ship_lat": 37.550476,
+                "ship_lon": 121.39057,
+                "last_port_name": "YANTAI",
+                "departure_port_info_portTime": "2026.07.10 13:16:00",
+                "next_port_name": "WEIHAI",
+                "arrival_port_info_label": "<span class=\"text-default\">CN</span><span class=\"text-default text-darker\">WEI</span>",
+                "arrival_time_datetime": ""
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    121.41723,
+                    37.561218
+                ]
+            },
+            "properties": {
+                "mmsi": "413875914",
+                "imo": "",
+                "shipname": "CHINACOASTGUARD34602",
+                "country": "CHINA",
+                "last_pos": "2026.07.12 02:49:25",
+                "vsl_length": 70,
+                "type_name": "Law Enforce",
+                "draught": 5.9,
+                "course": 0,
+                "speed": "0.00",
+                "ship_lat": 37.561218,
+                "ship_lon": 121.41723,
+                "last_port_name": "YANTAI",
+                "departure_port_info_portTime": "2026.07.02 13:25:00",
+                "next_port_name": "YANTAI",
+                "arrival_port_info_label": "<span class=\"text-default\">CN</span><span class=\"text-default text-darker\">YTG</span>",
+                "arrival_time_datetime": "2026.07.11 21:26:00"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    119.72439,
+                    39.940113
+                ]
+            },
+            "properties": {
+                "mmsi": "413876004",
+                "imo": "",
+                "shipname": "CHINACOASTGUARD34529",
+                "country": "CHINA",
+                "last_pos": "2026.07.11 18:47:26",
+                "vsl_length": 0,
+                "type_name": "Law Enforce",
+                "draught": 2.7,
+                "course": 0,
+                "speed": "0.00",
+                "ship_lat": 39.940113,
+                "ship_lon": 119.72439,
+                "last_port_name": "QINHUANGDAO",
+                "departure_port_info_portTime": "2026.07.10 06:55:00",
+                "next_port_name": "WEIFANG",
+                "arrival_port_info_label": "<span class=\"text-default\">CN</span><span class=\"text-default text-darker\">SHP</span>",
+                "arrival_time_datetime": "2026.07.11 18:29:00"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    120.87147,
+                    36.03828
+                ]
+            },
+            "properties": {
+                "mmsi": "413875916",
+                "imo": "",
+                "shipname": "CHINACOASTGUARD34604",
+                "country": "CHINA",
+                "last_pos": "2026.07.11 20:53:27",
+                "vsl_length": 64,
+                "type_name": "Law Enforce",
+                "draught": 2.8,
+                "course": "69",
+                "speed": "14.10",
+                "ship_lat": 36.03828,
+                "ship_lon": 120.87147,
+                "last_port_name": "QINGDAO",
+                "departure_port_info_portTime": "2026.07.11 19:00:00",
+                "next_port_name": "QINGDAO",
+                "arrival_port_info_label": "<span class=\"text-default\">CN</span><span class=\"text-default text-darker\">QDG</span>",
+                "arrival_time_datetime": "2026.07.12 03:49:00"
+            }
+        }
+    ]
+}
