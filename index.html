@@ -5,115 +5,291 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>海洋動態監控系統 (Ship Dynamic Dashboard)</title>
     
+    <!-- Leaflet CSS & JS -->
     <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
     <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
     
+    <!-- Tailwind CSS -->
     <script src="https://cdn.tailwindcss.com"></script>
 
     <style>
-        body { margin: 0; padding: 0; background-color: #0f172a; color: white; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; overflow: hidden; }
+        body { margin: 0; padding: 0; background-color: #0f172a; color: white; font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-serif; overflow: hidden; }
         #map { height: 100vh; width: 100vw; z-index: 1; }
         
-        /* 懸浮控制面板 - 移至右上角 */
+        /* 懸浮控制面板 - 右上角 */
         #control-panel {
-            position: absolute; top: 20px; right: 20px; z-index: 1000;
-            background: rgba(15, 23, 42, 0.85); backdrop-filter: blur(12px);
-            border: 1px solid #334155; border-radius: 12px; 
-            width: 320px; box-shadow: 0 10px 25px rgba(0,0,0,0.5);
+            position: absolute; top: 16px; right: 16px; z-index: 1000;
+            background: rgba(15, 23, 42, 0.92); backdrop-filter: blur(14px);
+            border: 1px solid #334155; border-radius: 14px; 
+            width: 375px; box-shadow: 0 12px 30px rgba(0, 0, 0, 0.6);
             overflow: hidden; transition: all 0.3s ease;
         }
 
         /* 控制面板標題列 (可點擊摺疊) */
         #panel-header {
-            padding: 15px 20px; display: flex; justify-content: space-between; align-items: center;
-            cursor: pointer; background: rgba(30, 41, 59, 0.5); border-bottom: 1px solid transparent;
+            padding: 14px 18px; display: flex; justify-content: space-between; align-items: center;
+            cursor: pointer; background: rgba(30, 41, 59, 0.7); border-bottom: 1px solid transparent;
         }
-        #panel-header:hover { background: rgba(30, 41, 59, 0.8); }
+        #panel-header:hover { background: rgba(30, 41, 59, 0.95); }
         #panel-header.expanded { border-bottom: 1px solid #334155; }
         
         /* 控制面板內容區 */
         #panel-content {
-            padding: 0 20px 20px 20px;
-            max-height: 0; opacity: 0; overflow: hidden;
+            padding: 0 18px 18px 18px;
+            max-height: 0; opacity: 0; overflow-y: auto; overflow-x: hidden;
             transition: max-height 0.4s ease, opacity 0.4s ease, padding 0.4s ease;
         }
         #panel-content.show {
-            max-height: 500px; opacity: 1; padding: 15px 20px 20px 20px;
+            max-height: 86vh; opacity: 1; padding: 14px 18px 18px 18px;
         }
         
         .toggle-icon { transition: transform 0.3s; }
         .toggle-icon.rotated { transform: rotate(180deg); }
 
-        .file-upload-btn {
-            display: inline-block; width: 100%; padding: 10px;
-            background: #2563eb; color: white; text-align: center;
-            border-radius: 8px; cursor: pointer; transition: background 0.3s; font-weight: bold;
+        /* 自訂滾動條 */
+        .custom-scrollbar::-webkit-scrollbar, #panel-content::-webkit-scrollbar, .popup-scroll-container::-webkit-scrollbar { width: 5px; }
+        .custom-scrollbar::-webkit-scrollbar-track, #panel-content::-webkit-scrollbar-track, .popup-scroll-container::-webkit-scrollbar-track { background: #1e293b; }
+        .custom-scrollbar::-webkit-scrollbar-thumb, #panel-content::-webkit-scrollbar-thumb, .popup-scroll-container::-webkit-scrollbar-thumb { background: #475569; border-radius: 3px; }
+        .custom-scrollbar::-webkit-scrollbar-thumb:hover, #panel-content::-webkit-scrollbar-thumb:hover, .popup-scroll-container::-webkit-scrollbar-thumb:hover { background: #64748b; }
+
+        /* 按鈕樣式 */
+        .btn-action {
+            display: inline-flex; align-items: center; justify-content: center; gap: 6px; width: 100%; padding: 8px 12px;
+            background: linear-gradient(135deg, #0284c7, #0369a1); color: white; text-align: center; font-size: 13px;
+            border-radius: 8px; cursor: pointer; transition: all 0.2s; font-weight: 600; border: 1px solid #38bdf8;
         }
-        .file-upload-btn:hover { background: #1d4ed8; }
+        .btn-action:hover { background: linear-gradient(135deg, #0369a1, #075985); transform: translateY(-1px); box-shadow: 0 4px 12px rgba(14, 165, 233, 0.3); }
+        .btn-action:active { transform: translateY(0); }
+
+        .btn-secondary {
+            display: inline-flex; align-items: center; justify-content: center; gap: 4px; padding: 6px 10px;
+            background: #334155; color: #cbd5e1; text-align: center; font-size: 12px;
+            border-radius: 6px; cursor: pointer; transition: all 0.2s; font-weight: 500; border: 1px solid #475569;
+        }
+        .btn-secondary:hover { background: #475569; color: white; border-color: #64748b; }
+
+        .file-upload-btn {
+            display: inline-block; width: 100%; padding: 8px 10px;
+            background: #1e293b; color: #94a3b8; text-align: center; border: 1px dashed #475569;
+            border-radius: 8px; cursor: pointer; transition: all 0.2s; font-size: 12px; font-weight: 500;
+        }
+        .file-upload-btn:hover { background: #334155; color: #e2e8f0; border-color: #64748b; }
         input[type="file"] { display: none; }
 
+        /* 標籤頁切換 */
+        .tab-item {
+            flex: 1; text-align: center; padding: 6px 4px; font-size: 11px; font-weight: 600;
+            color: #94a3b8; border-radius: 6px; cursor: pointer; transition: all 0.2s;
+        }
+        .tab-item.active { background: #0284c7; color: white; box-shadow: 0 2px 6px rgba(2, 132, 199, 0.4); }
+
+        /* 輸入框樣式 */
+        .input-dark {
+            width: 100%; background: #0f172a; border: 1px solid #334155; border-radius: 6px;
+            padding: 6px 10px; color: #f8fafc; font-size: 12px; outline: none; transition: border 0.2s;
+        }
+        .input-dark:focus { border-color: #38bdf8; }
+
         /* Leaflet Popup 樣式自訂 */
-        .leaflet-popup-content-wrapper { background: #1e293b; color: #f8fafc; border-radius: 8px; border: 1px solid #475569; padding: 0; }
-        .leaflet-popup-content { margin: 15px; }
+        .leaflet-popup-content-wrapper { background: #1e293b; color: #f8fafc; border-radius: 10px; border: 1px solid #475569; padding: 0; box-shadow: 0 10px 25px rgba(0,0,0,0.6); }
+        .leaflet-popup-content { margin: 12px 14px; }
         .leaflet-popup-tip { background: #1e293b; }
         
-        .popup-title { font-size: 16px; font-weight: bold; color: #38bdf8; border-bottom: 2px solid #0ea5e9; padding-bottom: 5px; margin-bottom: 10px; }
-        
-        /* 捲軸容器，確保內容過多時可滑動 */
-        .popup-scroll-container {
-            max-height: 280px; overflow-y: auto; padding-right: 5px;
-        }
-        
-        /* 自訂捲軸樣式 */
-        .popup-scroll-container::-webkit-scrollbar { width: 6px; }
-        .popup-scroll-container::-webkit-scrollbar-track { background: #1e293b; }
-        .popup-scroll-container::-webkit-scrollbar-thumb { background: #475569; border-radius: 3px; }
-        .popup-scroll-container::-webkit-scrollbar-thumb:hover { background: #64748b; }
-
-        .popup-table { width: 100%; border-collapse: collapse; font-size: 13px; }
-        .popup-table th { text-align: left; padding: 6px; border-bottom: 1px solid #334155; color: #94a3b8; width: 40%; white-space: nowrap; }
-        .popup-table td { text-align: left; padding: 6px; border-bottom: 1px solid #334155; font-weight: 500; }
+        .popup-title { font-size: 15px; font-weight: bold; color: #38bdf8; border-bottom: 2px solid #0ea5e9; padding-bottom: 4px; margin-bottom: 8px; }
+        .popup-table { width: 100%; border-collapse: collapse; font-size: 12px; }
+        .popup-table th { text-align: left; padding: 5px 6px; border-bottom: 1px solid #334155; color: #94a3b8; width: 40%; white-space: nowrap; }
+        .popup-table td { text-align: left; padding: 5px 6px; border-bottom: 1px solid #334155; font-weight: 500; }
         
         #loading-overlay {
             position: fixed; top: 0; left: 0; width: 100%; height: 100%;
-            background: rgba(15, 23, 42, 0.8); z-index: 2000;
+            background: rgba(15, 23, 42, 0.85); z-index: 2000;
             display: none; justify-content: center; align-items: center; flex-direction: column;
         }
-        .loader { border: 4px solid #334155; border-top: 4px solid #38bdf8; border-radius: 50%; width: 50px; height: 50px; animation: spin 1s linear infinite; }
+        .loader { border: 4px solid #334155; border-top: 4px solid #38bdf8; border-radius: 50%; width: 48px; height: 48px; animation: spin 1s linear infinite; }
         @keyframes spin { 0% { transform: rotate(0deg); } 100% { transform: rotate(360deg); } }
+
+        /* 航跡端點動態標記 */
+        .pulse-marker-end {
+            width: 14px; height: 14px; background: #f59e0b; border: 2px solid white; border-radius: 50%;
+            box-shadow: 0 0 10px #f59e0b; animation: pulse 1.8s infinite;
+        }
+        .pulse-marker-start {
+            width: 12px; height: 12px; background: #10b981; border: 2px solid white; border-radius: 50%;
+            box-shadow: 0 0 8px #10b981;
+        }
+        @keyframes pulse {
+            0% { box-shadow: 0 0 0 0 rgba(245, 158, 11, 0.9); }
+            70% { box-shadow: 0 0 0 12px rgba(245, 158, 11, 0); }
+            100% { box-shadow: 0 0 0 0 rgba(245, 158, 11, 0); }
+        }
     </style>
 </head>
 <body>
 
     <div id="loading-overlay">
         <div class="loader mb-4"></div>
-        <div id="loading-text" class="text-xl font-bold text-sky-400">正在從伺服器載入最新戰情資料...</div>
-        <div class="text-sm text-slate-400 mt-2">資料同步中，可能需要 15~30 秒，請稍候。</div>
+        <div id="loading-text" class="text-lg font-bold text-sky-400">正在擷取 MarineTraffic 航跡回放資料...</div>
+        <div id="loading-subtext" class="text-xs text-slate-400 mt-2">資料解析與軌跡繪製中，請稍候。</div>
     </div>
 
+    <!-- 右上角戰情懸浮控制面板 -->
     <div id="control-panel">
         <div id="panel-header" onclick="togglePanel()">
             <div class="flex items-center gap-2">
                 <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5 text-sky-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
-                <h1 class="text-lg font-bold text-sky-400 m-0">功能選單</h1>
+                <h1 class="text-sm font-bold text-sky-400 m-0 tracking-wide">海洋戰情動態控制面板</h1>
             </div>
             <svg id="toggle-icon" class="toggle-icon w-5 h-5 text-slate-300" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
         </div>
         
-        <div id="panel-content">
-            <p class="text-xs text-slate-400 mb-4">Tactical Ship Dynamic Dashboard</p>
+        <div id="panel-content" class="custom-scrollbar">
             
-            <label class="file-upload-btn mb-4">
-                <input type="file" id="geojson-input" accept=".geojson,.json" />
-                <span id="upload-text">手動匯入 GeoJSON (備用)</span>
-            </label>
+            <!-- 區塊 1: MarineTraffic Playback 航跡回放爬取與疊加 -->
+            <div class="mb-4 bg-slate-900/80 p-3 rounded-xl border border-sky-900/50 shadow-inner">
+                <div class="flex items-center justify-between mb-2">
+                    <div class="flex items-center gap-1.5">
+                        <span class="inline-block w-2 h-2 rounded-full bg-amber-400 animate-ping"></span>
+                        <span class="text-xs font-bold text-amber-400 uppercase tracking-wider">MarineTraffic 航跡回放 (Playback)</span>
+                    </div>
+                </div>
 
-            <div class="grid grid-cols-2 gap-2 text-sm bg-slate-800 p-3 rounded-lg border border-slate-700">
-                <div class="text-slate-400">當前標定數量</div>
-                <div class="text-right font-bold text-emerald-400" id="ship-count">0 艘</div>
-                <div class="text-slate-400">資料來源</div>
-                <div class="text-right font-bold text-white text-xs truncate" id="data-source">等待載入</div>
+                <!-- 分頁按鈕切換 -->
+                <div class="flex bg-slate-800 p-1 rounded-lg mb-3 gap-1 border border-slate-700">
+                    <div class="tab-item active" id="tab-query" onclick="switchTrackTab('query')">🎯 條件爬取</div>
+                    <div class="tab-item" id="tab-shareurl" onclick="switchTrackTab('shareurl')">🔗 分享網址</div>
+                    <div class="tab-item" id="tab-paste" onclick="switchTrackTab('paste')">📋 貼上JSON</div>
+                    <div class="tab-item" id="tab-proxy" onclick="switchTrackTab('proxy')">⚙️ 代理設定</div>
+                </div>
+
+                <!-- Tab 1: 條件搜尋與爬取 -->
+                <div id="track-panel-query" class="space-y-2.5">
+                    <div>
+                        <label class="text-[11px] text-slate-400 block mb-1">目標識別碼 / 船名 / MMSI / Ship ID</label>
+                        <div class="relative">
+                            <input type="text" id="target-identifier" class="input-dark pl-7" placeholder="例: XIANG YANG HONG 03 或 3817976" value="3817976" />
+                            <span class="absolute left-2.5 top-2 text-slate-500 text-xs">🚢</span>
+                        </div>
+                    </div>
+
+                    <div class="grid grid-cols-2 gap-2">
+                        <div>
+                            <label class="text-[11px] text-slate-400 block mb-1">起始時間 (UTC/本地)</label>
+                            <input type="text" id="track-start-time" class="input-dark text-[11px]" placeholder="YYYY-MM-DD HH:mm" />
+                        </div>
+                        <div>
+                            <label class="text-[11px] text-slate-400 block mb-1">結束時間 (UTC/本地)</label>
+                            <input type="text" id="track-end-time" class="input-dark text-[11px]" placeholder="YYYY-MM-DD HH:mm" />
+                        </div>
+                    </div>
+
+                    <!-- 快捷時間選單 -->
+                    <div class="flex gap-1">
+                        <button type="button" onclick="setQuickTimeRange(24)" class="btn-secondary flex-1 py-1 text-[11px]">近 24 小時</button>
+                        <button type="button" onclick="setQuickTimeRange(48)" class="btn-secondary flex-1 py-1 text-[11px]">近 48 小時</button>
+                        <button type="button" onclick="setQuickTimeRange(72)" class="btn-secondary flex-1 py-1 text-[11px]">近 72 小時</button>
+                    </div>
+
+                    <button type="button" onclick="executeTrackFetch()" class="btn-action mt-2">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z" /></svg>
+                        爬取並疊加航跡
+                    </button>
+                </div>
+
+                <!-- Tab 2: MarineTraffic Share Playback URL 自動解析 -->
+                <div id="track-panel-shareurl" class="space-y-2.5 hidden">
+                    <div>
+                        <label class="text-[11px] text-slate-400 block mb-1">貼上 MarineTraffic Playback 分享網址</label>
+                        <textarea id="share-url-input" class="input-dark h-16 text-[11px] resize-none" placeholder="https://www.marinetraffic.com/.../zoom:7?share_playback=..."></textarea>
+                    </div>
+                    <button type="button" onclick="parseAndFetchShareUrl()" class="btn-action">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-8l-4-4m0 0L8 8m4-4v12" /></svg>
+                        解析參數並載入
+                    </button>
+                </div>
+
+                <!-- Tab 3: 直接貼上 JSON 航跡 (防 CORS / Cloudflare 阻擋備案) -->
+                <div id="track-panel-paste" class="space-y-2.5 hidden">
+                    <div>
+                        <label class="text-[11px] text-slate-400 block mb-1">貼上 MarineTraffic 回傳之 Track JSON / GeoJSON</label>
+                        <textarea id="json-paste-input" class="input-dark h-20 text-[11px] font-mono resize-none" placeholder='貼上包含座標點位的 JSON (如 [{"LAT":22.5,"LON":120.6,"SPEED":105,...}] 或 FeatureCollection)'></textarea>
+                    </div>
+                    <button type="button" onclick="parsePastedJson()" class="btn-action">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" /></svg>
+                        立即解析並繪製
+                    </button>
+                </div>
+
+                <!-- Tab 4: 代理與後端設定 -->
+                <div id="track-panel-proxy" class="space-y-2.5 hidden text-xs">
+                    <div>
+                        <label class="text-[11px] text-slate-400 block mb-1">CORS 代理 / 後端 API 轉發網址</label>
+                        <select id="proxy-selector" onchange="handleProxySelectChange()" class="input-dark mb-1.5 text-[11px]">
+                            <option value="https://corsproxy.io/?">CORSProxy.io (公開轉發)</option>
+                            <option value="https://api.allorigins.win/raw?url=">AllOrigins (公開轉發)</option>
+                            <option value="http://127.0.0.1:8000/api/playback">本機 Python 爬蟲 (localhost:8000)</option>
+                            <option value="custom">自訂後端端點 (Custom Proxy)</option>
+                        </select>
+                        <input type="text" id="custom-proxy-url" class="input-dark text-[11px]" value="https://corsproxy.io/?" placeholder="輸入 Proxy 或後端前綴 URL" />
+                    </div>
+                    <div class="p-2 bg-slate-800 rounded border border-slate-700 text-[11px] text-slate-300">
+                        <span class="text-amber-300 font-bold">💡 提示：</span>MarineTraffic 網頁具有 Cloudflare 盾，若前端直連請求遭拒，可切換使用本機 Python 爬蟲代理，或使用「貼上 JSON」模式。
+                    </div>
+                </div>
+
+                <!-- 航跡狀態提示列 -->
+                <div id="track-status-box" class="mt-2 text-[11px] text-slate-400 bg-slate-950/60 px-2.5 py-1.5 rounded border border-slate-800 flex items-center justify-between">
+                    <span id="track-status-text">航跡圖層：未載入</span>
+                    <span id="track-point-count" class="text-amber-400 font-bold">0 點</span>
+                </div>
             </div>
+
+            <!-- 區塊 2: 航跡資訊與圖層控制 (已載入時展示) -->
+            <div id="track-info-card" class="mb-4 bg-slate-900/90 p-3 rounded-xl border border-amber-500/30 hidden">
+                <div class="flex items-center justify-between border-b border-slate-700 pb-2 mb-2">
+                    <div class="flex items-center gap-1.5">
+                        <span class="w-2.5 h-2.5 rounded-full bg-amber-400"></span>
+                        <span id="track-ship-name" class="font-bold text-amber-300 text-xs">航跡目標：XIANG YANG HONG 03</span>
+                    </div>
+                    <span id="track-time-span" class="text-[10px] text-slate-400">24h 航跡</span>
+                </div>
+
+                <div class="grid grid-cols-3 gap-1.5 text-center text-[11px] mb-2.5">
+                    <div class="bg-slate-800 p-1.5 rounded border border-slate-700">
+                        <div class="text-slate-400 text-[10px]">總航程</div>
+                        <div id="stat-distance" class="font-bold text-sky-400">0 nm</div>
+                    </div>
+                    <div class="bg-slate-800 p-1.5 rounded border border-slate-700">
+                        <div class="text-slate-400 text-[10px]">平均航速</div>
+                        <div id="stat-avg-speed" class="font-bold text-emerald-400">0 kn</div>
+                    </div>
+                    <div class="bg-slate-800 p-1.5 rounded border border-slate-700">
+                        <div class="text-slate-400 text-[10px]">最高航速</div>
+                        <div id="stat-max-speed" class="font-bold text-amber-400">0 kn</div>
+                    </div>
+                </div>
+
+                <div class="flex gap-1.5">
+                    <button type="button" onclick="focusTrackBounds()" class="btn-secondary flex-1 py-1 text-[11px]">🎯 聚焦航跡</button>
+                    <button type="button" onclick="toggleTrackVisibility()" id="btn-toggle-track" class="btn-secondary flex-1 py-1 text-[11px]">👁️ 隱藏航跡</button>
+                    <button type="button" onclick="clearTrackLayer()" class="btn-secondary py-1 text-[11px] text-red-400 hover:text-red-300">🗑️ 清除</button>
+                </div>
+            </div>
+
+            <!-- 區塊 3: 原始資料與手動匯入 GeoJSON -->
+            <div class="space-y-3 pt-1 border-t border-slate-800">
+                <label class="file-upload-btn">
+                    <input type="file" id="geojson-input" accept=".geojson,.json" />
+                    <span id="upload-text">📂 手動匯入 GeoJSON 圖層 (備用)</span>
+                </label>
+
+                <div class="grid grid-cols-2 gap-2 text-xs bg-slate-800/80 p-2.5 rounded-lg border border-slate-700">
+                    <div class="text-slate-400">當前標定數量</div>
+                    <div class="text-right font-bold text-emerald-400" id="ship-count">0 艘</div>
+                    <div class="text-slate-400">資料來源</div>
+                    <div class="text-right font-bold text-white text-[11px] truncate" id="data-source">等待載入</div>
+                </div>
+            </div>
+
         </div>
     </div>
 
@@ -131,16 +307,32 @@
             header.classList.toggle('expanded');
         }
 
-        const map = L.map('map').setView([23.5, 121.0], 6);
+        // 預設展開控制面板
+        document.addEventListener('DOMContentLoaded', () => {
+            const content = document.getElementById('panel-content');
+            const icon = document.getElementById('toggle-icon');
+            const header = document.getElementById('panel-header');
+            content.classList.add('show');
+            icon.classList.add('rotated');
+            header.classList.add('expanded');
+            setQuickTimeRange(24);
+        });
+
+        // 初始化地圖 (置中台灣海峽周邊)
+        const map = L.map('map', {
+            zoomControl: false
+        }).setView([22.5, 120.6], 7);
+
+        L.control.zoom({ position: 'bottomright' }).addTo(map);
+
         L.tileLayer('https://mt1.google.com/vt/lyrs=m&hl=zh-TW&x={x}&y={y}&z={z}', {
             maxZoom: 20, attribution: '&copy; Google Maps'
         }).addTo(map);
 
         let geojsonLayer = null;
 
-        // --- 新增：載入 Github Repo 內的 4 個固定 GeoJSON 圖層 ---
+        // --- 載入固定 GeoJSON 圖層 ---
         function loadPredefinedLayers() {
-            // 定義檔案名稱與對應顏色
             const predefinedFiles = [
                 { url: '6.geojson', color: '#3b82f6' }, // 藍色
                 { url: '12.geojson', color: '#3b82f6' }, // 藍色
@@ -156,23 +348,14 @@
                     })
                     .then(data => {
                         L.geoJSON(data, {
-                            // 設定多邊形或線條樣式 (半透明)
                             style: {
-                                color: file.color,       // 邊框顏色
-                                weight: 2,               // 邊框寬度
-                                opacity: 0.8,            // 邊框透明度
-                                fillColor: file.color,   // 內部填充顏色
-                                fillOpacity: 0.3         // 內部半透明度 (0.3代表30%)
+                                color: file.color, weight: 2, opacity: 0.8,
+                                fillColor: file.color, fillOpacity: 0.3
                             },
-                            // 如果圖層內容是點位 (Point)，則繪製圓點
                             pointToLayer: function (feature, latlng) {
                                 return L.circleMarker(latlng, {
-                                    radius: 6,
-                                    fillColor: file.color,
-                                    color: "#ffffff",
-                                    weight: 1,
-                                    opacity: 1,
-                                    fillOpacity: 0.7
+                                    radius: 6, fillColor: file.color, color: "#ffffff",
+                                    weight: 1, opacity: 1, fillOpacity: 0.7
                                 });
                             }
                         }).addTo(map);
@@ -181,11 +364,9 @@
             });
         }
 
-        // 初始化載入固定圖層
         loadPredefinedLayers();
-        // ----------------------------------------------------
 
-        // 主資料(船隻點位)預設樣式 (紅色)
+        // 主資料(船隻點位)樣式
         const markerOptions = {
             radius: 6, fillColor: "#ef4444", color: "#ffffff", weight: 2, opacity: 1, fillOpacity: 0.8
         };
@@ -196,7 +377,7 @@
             geojsonLayer = L.geoJSON(data, {
                 pointToLayer: (feature, latlng) => L.circleMarker(latlng, markerOptions),
                 onEachFeature: (feature, layer) => {
-                    const props = feature.properties;
+                    const props = feature.properties || {};
                     
                     const infoList = [
                         { label: '船名', val: props.shipname },
@@ -222,8 +403,8 @@
                     infoList.forEach(item => {
                         const displayVal = (item.val === null || item.val === undefined || item.val === '') ? 'N/A' : item.val;
                         let colorClass = '';
-                        if (item.label === '最新時間') colorClass = 'text-emerald-400';
-                        if (item.label === '目標區域') colorClass = 'text-sky-400';
+                        if (item.label === '最新時間') colorClass = 'text-emerald-400 font-bold';
+                        if (item.label === '目標區域') colorClass = 'text-sky-400 font-bold';
                         
                         tableRows += `<tr><th>${item.label}</th><td class="${colorClass}">${displayVal}</td></tr>`;
                     });
@@ -231,16 +412,16 @@
                     layer.bindPopup(`
                         <div class="popup-title">${props.shipname || '未知船名'}</div>
                         <div class="popup-scroll-container">
-                            <table class="popup-table">
-                                ${tableRows}
-                            </table>
+                            <table class="popup-table">${tableRows}</table>
                         </div>
-                    `, { minWidth: 320 });
+                    `, { minWidth: 300 });
                 }
             }).addTo(map);
 
-            map.fitBounds(geojsonLayer.getBounds(), { padding: [50, 50] });
-            document.getElementById('ship-count').innerText = `${data.features.length} 艘`;
+            if (geojsonLayer.getLayers().length > 0) {
+                map.fitBounds(geojsonLayer.getBounds(), { padding: [50, 50] });
+            }
+            document.getElementById('ship-count').innerText = `${(data.features || []).length} 艘`;
             document.getElementById('data-source').innerText = sourceName;
         }
 
@@ -267,7 +448,7 @@
                 });
         }
 
-        // 手動匯入 (備用功能)
+        // 手動匯入
         document.getElementById('geojson-input').addEventListener('change', function(event) {
             const file = event.target.files[0];
             if (!file) return;
@@ -280,6 +461,419 @@
             };
             reader.readAsText(file);
         });
+
+        // ==========================================
+        //  MARINETRAFFIC PLAYBACK 航跡疊加核心模組
+        // ==========================================
+
+        let trackLayerGroup = L.layerGroup().addTo(map);
+        let trackPointsData = [];
+        let isTrackVisible = true;
+
+        // 分頁切換
+        function switchTrackTab(tabName) {
+            const tabs = ['query', 'shareurl', 'paste', 'proxy'];
+            tabs.forEach(t => {
+                const btn = document.getElementById(`tab-${t}`);
+                const pnl = document.getElementById(`track-panel-${t}`);
+                if (btn) btn.classList.toggle('active', t === tabName);
+                if (pnl) pnl.classList.toggle('hidden', t !== tabName);
+            });
+        }
+
+        // 快速設定時間範圍
+        function setQuickTimeRange(hours) {
+            const now = new Date();
+            const past = new Date(now.getTime() - hours * 60 * 60 * 1000);
+            
+            const formatTime = (d) => {
+                const pad = (n) => String(n).padStart(2, '0');
+                return `${d.getFullYear()}-${pad(d.getMonth()+1)}-${pad(d.getDate())} ${pad(d.getHours())}:${pad(d.getMinutes())}`;
+            };
+
+            document.getElementById('track-start-time').value = formatTime(past);
+            document.getElementById('track-end-time').value = formatTime(now);
+        }
+
+        function handleProxySelectChange() {
+            const val = document.getElementById('proxy-selector').value;
+            const customInput = document.getElementById('custom-proxy-url');
+            if (val !== 'custom') {
+                customInput.value = val;
+            }
+        }
+
+        // 取得有效 Proxy 前綴
+        function getActiveProxyUrl() {
+            const custom = document.getElementById('custom-proxy-url').value.trim();
+            return custom;
+        }
+
+        // 格式化秒數時間
+        function parseTimestamp(ts) {
+            if (!ts) return 'N/A';
+            if (typeof ts === 'number' || !isNaN(Number(ts))) {
+                const num = Number(ts);
+                const date = new Date(num > 1e11 ? num : num * 1000);
+                return date.toISOString().replace('T', ' ').substring(0, 19) + ' UTC';
+            }
+            return String(ts);
+        }
+
+        // 計算兩經緯度距離 (海浬 nm)
+        function calcDistanceNm(lat1, lon1, lat2, lon2) {
+            const R = 3440.065; // 地球半徑 (海浬)
+            const dLat = (lat2 - lat1) * Math.PI / 180;
+            const dLon = (lon2 - lon1) * Math.PI / 180;
+            const a = Math.sin(dLat/2) * Math.sin(dLat/2) +
+                      Math.cos(lat1 * Math.PI / 180) * Math.cos(lat2 * Math.PI / 180) *
+                      Math.sin(dLon/2) * Math.sin(dLon/2);
+            const c = 2 * Math.atan2(Math.sqrt(a), Math.sqrt(1-a));
+            return R * c;
+        }
+
+        // 繪製航跡至圖臺
+        function renderMarineTrafficTrack(points, shipMeta = {}) {
+            trackLayerGroup.clearLayers();
+            trackPointsData = points;
+
+            if (!points || points.length === 0) {
+                alert("未解析到任何有效航跡點位！");
+                document.getElementById('track-status-text').innerText = "航跡點位：0 筆";
+                document.getElementById('track-point-count').innerText = "0 點";
+                return;
+            }
+
+            const latlngs = [];
+            let totalDistance = 0;
+            let speedSum = 0;
+            let speedCount = 0;
+            let maxSpeed = 0;
+
+            points.forEach((pt, idx) => {
+                const lat = Number(pt.lat || pt.LAT || pt.latitude || (pt.geometry && pt.geometry.coordinates));
+                const lon = Number(pt.lon || pt.LON || pt.longitude || (pt.geometry && pt.geometry.coordinates[0]));
+                
+                if (isNaN(lat) || isNaN(lon)) return;
+                
+                const latlng = [lat, lon];
+                latlngs.push(latlng);
+
+                // 航速計算 (處理 105 -> 10.5 節的 MarineTraffic 特性)
+                let rawSpeed = pt.speed ?? pt.SPEED ?? pt.sog ?? (pt.properties && pt.properties.speed);
+                let speed = 0;
+                if (rawSpeed !== undefined && rawSpeed !== null && !isNaN(Number(rawSpeed))) {
+                    speed = Number(rawSpeed);
+                    if (speed > 50 && speed < 1000) speed = speed / 10; // MarineTraffic 十倍節轉換
+                    speedSum += speed;
+                    speedCount++;
+                    if (speed > maxSpeed) maxSpeed = speed;
+                }
+
+                const course = pt.course ?? pt.COURSE ?? pt.cog ?? (pt.properties && pt.properties.course) ?? 'N/A';
+                const time = parseTimestamp(pt.timestamp ?? pt.TIMESTAMP ?? pt.last_pos ?? pt.time ?? (pt.properties && pt.properties.timestamp));
+
+                // 計算累積航程
+                if (idx > 0 && latlngs.length > 1) {
+                    const prev = latlngs[latlngs.length - 2];
+                    totalDistance += calcDistanceNm(prev[0], prev, lat, lon);
+                }
+
+                // 航跡節點圓點
+                const isStart = idx === 0;
+                const isEnd = idx === points.length - 1;
+
+                if (isStart) {
+                    // 起點標記
+                    const startIcon = L.divIcon({
+                        className: 'custom-div-icon',
+                        html: '<div class="pulse-marker-start"></div>',
+                        iconSize: [12, 12],
+                        iconAnchor: [6, 6]
+                    });
+                    const startMarker = L.marker(latlng, { icon: startIcon }).bindTooltip(`🟢 航跡起點<br>時間: ${time}<br>座標: ${lat.toFixed(4)}, ${lon.toFixed(4)}`, { direction: 'top' });
+                    trackLayerGroup.addLayer(startMarker);
+                } else if (isEnd) {
+                    // 終點 / 最新位置標記
+                    const endIcon = L.divIcon({
+                        className: 'custom-div-icon',
+                        html: '<div class="pulse-marker-end"></div>',
+                        iconSize: [14, 14],
+                        iconAnchor: [7, 7]
+                    });
+                    const endMarker = L.marker(latlng, { icon: endIcon }).bindTooltip(`🔴 最新航跡點 (${shipMeta.name || '目標'})<br>時間: ${time}<br>航速: ${speed.toFixed(1)} 節<br>航向: ${course}°`, { direction: 'top', permanent: false });
+                    trackLayerGroup.addLayer(endMarker);
+                } else {
+                    // 中繼點標記
+                    const waypoint = L.circleMarker(latlng, {
+                        radius: 3.5,
+                        fillColor: "#fbbf24",
+                        color: "#78350f",
+                        weight: 1,
+                        opacity: 0.9,
+                        fillOpacity: 0.9
+                    }).bindPopup(`
+                        <div class="popup-title">航跡節點 #${idx + 1}</div>
+                        <table class="popup-table">
+                            <tr><th>時間</th><td>${time}</td></tr>
+                            <tr><th>經度</th><td>${lon.toFixed(5)}</td></tr>
+                            <tr><th>緯度</th><td>${lat.toFixed(5)}</td></tr>
+                            <tr><th>航速</th><td class="text-emerald-400 font-bold">${speed.toFixed(1)} 節 (knots)</td></tr>
+                            <tr><th>航向</th><td class="text-sky-400 font-bold">${course}°</td></tr>
+                        </table>
+                    `, { minWidth: 220 });
+                    trackLayerGroup.addLayer(waypoint);
+                }
+            });
+
+            if (latlngs.length < 2) {
+                alert("有效航跡點不足 2 個，無法繪製軌跡線。");
+                return;
+            }
+
+            // 繪製主軌跡折線 (琥珀霓虹發光線)
+            const glowLine = L.polyline(latlngs, {
+                color: "#f59e0b",
+                weight: 6,
+                opacity: 0.35,
+                lineCap: 'round',
+                lineJoin: 'round'
+            });
+            const mainLine = L.polyline(latlngs, {
+                color: "#fbbf24",
+                weight: 3.5,
+                opacity: 0.95,
+                lineCap: 'round',
+                lineJoin: 'round'
+            });
+
+            trackLayerGroup.addLayer(glowLine);
+            trackLayerGroup.addLayer(mainLine);
+
+            // 自動縮放置中
+            map.fitBounds(mainLine.getBounds(), { padding: [60, 60] });
+
+            // 更新統計資訊 UI
+            const avgSpeed = speedCount > 0 ? (speedSum / speedCount).toFixed(1) : '0';
+            document.getElementById('stat-distance').innerText = `${totalDistance.toFixed(1)} nm`;
+            document.getElementById('stat-avg-speed').innerText = `${avgSpeed} kn`;
+            document.getElementById('stat-max-speed').innerText = `${maxSpeed.toFixed(1)} kn`;
+            
+            document.getElementById('track-status-text').innerText = `航跡：${shipMeta.name || '已載入'}`;
+            document.getElementById('track-point-count').innerText = `${points.length} 點`;
+            document.getElementById('track-ship-name').innerText = `航跡目標：${shipMeta.name || shipMeta.id || '未知船舶'}`;
+            document.getElementById('track-info-card').classList.remove('hidden');
+        }
+
+        // 執行爬取
+        async function executeTrackFetch() {
+            const target = document.getElementById('target-identifier').value.trim();
+            const start = document.getElementById('track-start-time').value.trim();
+            const end = document.getElementById('track-end-time').value.trim();
+            const proxy = getActiveProxyUrl();
+
+            if (!target) {
+                alert("請輸入船名、MMSI 或 MarineTraffic Ship ID！");
+                return;
+            }
+
+            const loadingOverlay = document.getElementById('loading-overlay');
+            const loadingText = document.getElementById('loading-text');
+            const loadingSubtext = document.getElementById('loading-subtext');
+            
+            loadingOverlay.style.display = 'flex';
+            loadingText.innerText = `正在擷取 [${target}] 之航跡資料...`;
+            loadingSubtext.innerText = `連線代理中 (${proxy ? 'Proxy 模式' : '直連模式'})...`;
+
+            try {
+                let endpoints = [];
+
+                if (proxy.includes('127.0.0.1') || proxy.includes('localhost')) {
+                    // 本機 Python 爬蟲代理格式
+                    endpoints.push(`${proxy}?target=${encodeURIComponent(target)}&start=${encodeURIComponent(start)}&end=${encodeURIComponent(end)}`);
+                } else {
+                    // 標準 MarineTraffic 端點透過 CORS Proxy 請求
+                    const cleanTarget = target.replace(/[^0-9]/g, '');
+                    const isNumeric = cleanTarget.length > 0 && target === cleanTarget;
+                    
+                    if (isNumeric) {
+                        const targetUrl1 = `https://www.marinetraffic.com/vesselDetails/latestPosition/shipid:${target}`;
+                        const targetUrl2 = `https://www.marinetraffic.com/en/ais/gettrack/shipid:${target}`;
+                        endpoints.push(proxy ? `${proxy}${encodeURIComponent(targetUrl1)}` : targetUrl1);
+                        endpoints.push(proxy ? `${proxy}${encodeURIComponent(targetUrl2)}` : targetUrl2);
+                    } else {
+                        const searchUrl = `https://www.marinetraffic.com/en/reports?asset_type=vessels&quicksearch=1&search=${encodeURIComponent(target)}`;
+                        endpoints.push(proxy ? `${proxy}${encodeURIComponent(searchUrl)}` : searchUrl);
+                    }
+                }
+
+                let successData = null;
+                let lastError = null;
+
+                for (let ep of endpoints) {
+                    try {
+                        const resp = await fetch(ep, {
+                            headers: { 'Accept': 'application/json, text/plain, */*' }
+                        });
+                        if (resp.ok) {
+                            const data = await resp.json();
+                            if (data && (Array.isArray(data) || data.data || data.rows || data.features || data.lat || data.LAT)) {
+                                successData = data;
+                                break;
+                            }
+                        }
+                    } catch (err) {
+                        lastError = err;
+                    }
+                }
+
+                loadingOverlay.style.display = 'none';
+
+                if (successData) {
+                    normalizeAndRenderData(successData, { name: target, id: target });
+                } else {
+                    handleFetchFallback(target, start, end);
+                }
+
+            } catch (error) {
+                loadingOverlay.style.display = 'none';
+                console.error("Fetch Error:", error);
+                handleFetchFallback(target, start, end);
+            }
+        }
+
+        // 當代理或直連失敗時的友善導引
+        function handleFetchFallback(target, start, end) {
+            const promptMsg = `【連線提示】\nMarineTraffic 設有 Cloudflare 防火牆限制，瀏覽器前端直連可能受阻。\n\n建議解決方式：\n1. 點擊「確定」切換至【貼上 JSON】分頁，將 MarineTraffic 上的航跡 JSON 直接貼上即可繪製。\n2. 或在【代理設定】分頁使用本機 Python 爬蟲代理 (Localhost API)。`;
+            if (confirm(promptMsg)) {
+                switchTrackTab('paste');
+            }
+        }
+
+        // 解析貼上的 JSON 航跡
+        function parsePastedJson() {
+            const raw = document.getElementById('json-paste-input').value.trim();
+            if (!raw) {
+                alert("請先貼上 JSON 資料！");
+                return;
+            }
+            try {
+                const data = JSON.parse(raw);
+                normalizeAndRenderData(data, { name: '貼上航跡資料' });
+            } catch (err) {
+                alert("JSON 格式解析錯誤，請確認貼上內容是否完整！");
+                console.error(err);
+            }
+        }
+
+        // 解析 Share Playback 網址
+        function parseAndFetchShareUrl() {
+            const shareUrl = document.getElementById('share-url-input').value.trim();
+            if (!shareUrl) {
+                alert("請先貼上 MarineTraffic Playback 分享網址！");
+                return;
+            }
+
+            try {
+                let parsedParam = null;
+                if (shareUrl.includes('share_playback=')) {
+                    const rawParam = shareUrl.split('share_playback=').split('&')[0];
+                    const decodedJson = decodeURIComponent(rawParam);
+                    parsedParam = JSON.parse(decodedJson);
+                } else {
+                    parsedParam = JSON.parse(shareUrl);
+                }
+
+                if (parsedParam) {
+                    let shipName = '未知船舶';
+                    let shipId = '';
+
+                    if (parsedParam.ships) {
+                        try {
+                            const decodedShips = JSON.parse(atob(parsedParam.ships));
+                            if (decodedShips && decodedShips[0]) {
+                                shipId = decodedShips[0].id || '';
+                                shipName = decodedShips[0].name || '';
+                            }
+                        } catch(e) { console.warn("Base64 ships parse failed", e); }
+                    }
+
+                    if (parsedParam.start) document.getElementById('track-start-time').value = parsedParam.start;
+                    if (parsedParam.end) document.getElementById('track-end-time').value = parsedParam.end;
+                    if (shipId || shipName) document.getElementById('target-identifier').value = shipId || shipName;
+
+                    alert(`已成功解析分享網址！\n目標: ${shipName} (ShipID: ${shipId})\n區間: ${parsedParam.start} ~ ${parsedParam.end}\n\n將自動為您切換至查詢分頁。`);
+                    switchTrackTab('query');
+                }
+            } catch (err) {
+                alert("無法解析此 Playback 網址，請確認網址是否包含 share_playback 參數！");
+                console.error(err);
+            }
+        }
+
+        // 通用正規化點位並繪製
+        function normalizeAndRenderData(data, meta = {}) {
+            let points = [];
+
+            if (Array.isArray(data)) {
+                points = data;
+            } else if (data.data && Array.isArray(data.data)) {
+                points = data.data;
+            } else if (data.rows && Array.isArray(data.rows)) {
+                points = data.rows;
+            } else if (data.data && data.data.rows && Array.isArray(data.data.rows)) {
+                points = data.data.rows;
+            } else if (data.type === 'FeatureCollection' && Array.isArray(data.features)) {
+                // GeoJSON 格式支援
+                data.features.forEach(f => {
+                    if (f.geometry && f.geometry.type === 'LineString') {
+                        f.geometry.coordinates.forEach(coord => {
+                            points.push({ lon: coord[0], lat: coord, properties: f.properties });
+                        });
+                    } else if (f.geometry && f.geometry.type === 'Point') {
+                        points.push({ lon: f.geometry.coordinates[0], lat: f.geometry.coordinates, properties: f.properties });
+                    }
+                });
+            } else if (data.LAT || data.lat) {
+                points = [data];
+            }
+
+            renderMarineTrafficTrack(points, meta);
+        }
+
+        // 控制航跡圖層顯示/隱藏
+        function toggleTrackVisibility() {
+            const btn = document.getElementById('btn-toggle-track');
+            if (isTrackVisible) {
+                map.removeLayer(trackLayerGroup);
+                btn.innerText = '👁️ 顯示航跡';
+                isTrackVisible = false;
+            } else {
+                map.addLayer(trackLayerGroup);
+                btn.innerText = '👁️ 隱藏航跡';
+                isTrackVisible = true;
+            }
+        }
+
+        // 聚焦航跡視圖
+        function focusTrackBounds() {
+            if (trackPointsData.length > 0) {
+                const bounds = L.latLngBounds(trackPointsData.map(p => [
+                    Number(p.lat || p.LAT || (p.geometry && p.geometry.coordinates[1])),
+                    Number(p.lon || p.LON || (p.geometry && p.geometry.coordinates[0]))
+                ]));
+                map.fitBounds(bounds, { padding: [50, 50] });
+            }
+        }
+
+        // 清除航跡圖層
+        function clearTrackLayer() {
+            trackLayerGroup.clearLayers();
+            trackPointsData = [];
+            document.getElementById('track-info-card').classList.add('hidden');
+            document.getElementById('track-status-text').innerText = '航跡圖層：已清除';
+            document.getElementById('track-point-count').innerText = '0 點';
+        }
     </script>
 </body>
 </html>
